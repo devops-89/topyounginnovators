@@ -16,7 +16,7 @@ import {
   Stack,
   Typography,
 } from "@mui/material";
-import { ArrowUpRight, ChevronDown, Menu, X } from "lucide-react";
+import { ChevronDown, Menu, X } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import React, { useState } from "react";
@@ -67,7 +67,7 @@ const Navbar = () => {
                 sx={{
                   display: "flex",
                   alignItems: "center",
-                  width: { xs: "100px", lg: "180px" },
+                  width: { xs: "60px", md: "90px", lg: "110px" },
                 }}
               >
                 <Image
@@ -75,7 +75,7 @@ const Navbar = () => {
                   alt="Logo"
                   width={150}
                   height={80}
-                  style={{ objectFit: "contain", width: "150px", height: "80px" }}
+                  style={{ objectFit: "contain", width: "100%", height: "auto" }}
                 />
               </Box>
             </Link>
@@ -249,7 +249,7 @@ const Navbar = () => {
                 </MenuItem>
                 <MenuItem
                   component={Link}
-                  href="https://usa.topyounginnovators.com"
+                  href="https://dev.america.topyounginnovators.org/"
                   sx={{ fontFamily: ibmPlexSans.style.fontFamily, fontSize: "14px", py: 1.2 }}
                 >
                   USA
@@ -377,24 +377,86 @@ const Navbar = () => {
               );
             })}
 
-            <Button
-              variant="contained"
-              endIcon={<ArrowUpRight size={18} />}
-              sx={{
-                mt: 2,
-                backgroundColor: COLORS.SECONDARY,
-                borderRadius: "50px",
-                textTransform: "none",
-                fontFamily: ibmPlexSans.style.fontFamily,
-                fontWeight: 600,
-                fontSize: "14px",
-                "&:hover": {
-                  backgroundColor: COLORS.PRIMARY,
-                },
-              }}
-            >
-              Let&apos;s Connect
-            </Button>
+            <Box>
+              <Stack
+                direction="row"
+                alignItems="center"
+                justifyContent="space-between"
+                onClick={() =>
+                  setMobileOpenDropdown(mobileOpenDropdown === "Select Country" ? null : "Select Country")
+                }
+                sx={{
+                  cursor: "pointer",
+                  color: COLORS.BLACK,
+                }}
+              >
+                <Typography
+                  sx={{
+                    fontFamily: ibmPlexSans.style.fontFamily,
+                    fontWeight: 500,
+                    fontSize: "18px",
+                  }}
+                >
+                  Select Country
+                </Typography>
+                <ChevronDown
+                  size={18}
+                  style={{
+                    transform: mobileOpenDropdown === "Select Country" ? "rotate(180deg)" : "rotate(0deg)",
+                    transition: "transform 0.2s ease",
+                  }}
+                />
+              </Stack>
+              <Collapse in={mobileOpenDropdown === "Select Country"} timeout="auto" unmountOnExit>
+                <Stack spacing={1.5} sx={{ pl: 2, pt: 2 }}>
+                  <Typography
+                    component={Link}
+                    href="https://india.topyounginnovators.com"
+                    onClick={() => setOpen(false)}
+                    sx={{
+                      fontFamily: ibmPlexSans.style.fontFamily,
+                      fontWeight: 500,
+                      fontSize: "15px",
+                      textDecoration: "none",
+                      color: COLORS.TEXT_MUTED,
+                      "&:hover": { color: COLORS.SECONDARY },
+                    }}
+                  >
+                    India
+                  </Typography>
+                  <Typography
+                    component={Link}
+                    href="https://dev.america.topyounginnovators.org/"
+                    onClick={() => setOpen(false)}
+                    sx={{
+                      fontFamily: ibmPlexSans.style.fontFamily,
+                      fontWeight: 500,
+                      fontSize: "15px",
+                      textDecoration: "none",
+                      color: COLORS.TEXT_MUTED,
+                      "&:hover": { color: COLORS.SECONDARY },
+                    }}
+                  >
+                    USA
+                  </Typography>
+                  <Typography
+                    component={Link}
+                    href="https://uae.topyounginnovators.com"
+                    onClick={() => setOpen(false)}
+                    sx={{
+                      fontFamily: ibmPlexSans.style.fontFamily,
+                      fontWeight: 500,
+                      fontSize: "15px",
+                      textDecoration: "none",
+                      color: COLORS.TEXT_MUTED,
+                      "&:hover": { color: COLORS.SECONDARY },
+                    }}
+                  >
+                    UAE
+                  </Typography>
+                </Stack>
+              </Collapse>
+            </Box>
           </Stack>
         </Box>
       </Drawer>

@@ -4,6 +4,9 @@ import "./globals.css";
 import Navbar from "@/components/widgets/navbar";
 import { AppRouterCacheProvider } from "@mui/material-nextjs/v15-appRouter";
 
+import { Box } from "@mui/material";
+import { CONSTANTS } from "@/utils/enum";
+
 export const metadata: Metadata = {
   title: "America's Top Young Innovators",
   description: "Next generation of innovators",
@@ -20,9 +23,9 @@ export default function RootLayout({
         <AppRouterCacheProvider>
           <Navbar/>
           
-          <main style={{ paddingTop: "100px" }}>
+          <Box component="main" sx={{ pt: { xs: "60px", lg: `${CONSTANTS.NAV_HEIGHT}px` } }}>
             {children}
-          </main>
+          </Box>
         </AppRouterCacheProvider>
       </body>
     </html>
