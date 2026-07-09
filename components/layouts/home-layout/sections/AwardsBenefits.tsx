@@ -78,8 +78,8 @@ const AwardsBenefitsSection = () => {
                 mt: "24px",
                 fontFamily: polySans.style.fontFamily,
                 fontWeight: 400,
-                fontSize: "40px",
-                lineHeight: "57px",
+                fontSize: { xs: "28px", sm: "32px", md: "40px" },
+                lineHeight: { xs: 1.2, md: "57px" },
                 letterSpacing: "-0.03em",
                 color: "#111",
                 textAlign: "center",
@@ -90,13 +90,13 @@ const AwardsBenefitsSection = () => {
             <SplitText
               text={awards.description}
               sx={{
-                mt: "24px",
-                width: "932px",
-                maxWidth: "100%",
+                mt: { xs: "16px", md: "24px" },
+                width: "100%",
+                maxWidth: "932px",
                 fontFamily: poppins.style.fontFamily,
                 fontWeight: 400,
-                fontSize: "22px",
-                lineHeight: "30px",
+                fontSize: { xs: "16px", sm: "18px", md: "22px" },
+                lineHeight: { xs: 1.5, md: "30px" },
                 letterSpacing: "-0.02em",
                 color: "#666666",
                 textAlign: "center",
@@ -127,10 +127,10 @@ const AwardsBenefitsSection = () => {
                 >
                   <Box
                     sx={{
-                      width: "140px",
-                      height: "140px",
+                      width: { xs: "100px", md: "120px", lg: "140px" },
+                      height: { xs: "100px", md: "120px", lg: "140px" },
                       position: "relative",
-                      mb: "24px",
+                      mb: { xs: "16px", md: "24px" },
                     }}
                   >
                     <Image
@@ -147,7 +147,7 @@ const AwardsBenefitsSection = () => {
                     sx={{
                       fontFamily: poppins.style.fontFamily,
                       fontWeight: 600,
-                      fontSize: "30px",
+                      fontSize: { xs: "22px", md: "26px", lg: "30px" },
                       color: "#0A0A0A",
                       mb: "18px",
                     }}
@@ -160,8 +160,8 @@ const AwardsBenefitsSection = () => {
                       sx={{
                         fontFamily: polySans.style.fontFamily,
                         fontWeight: 400,
-                        fontSize: "20px",
-                        lineHeight: "20px",
+                        fontSize: { xs: "16px", md: "18px", lg: "20px" },
+                        lineHeight: 1.2,
                         letterSpacing: "0%",
                         color: "#5C5C5C",
                         textAlign: "center",
@@ -175,8 +175,8 @@ const AwardsBenefitsSection = () => {
                     sx={{
                       fontFamily: polySans.style.fontFamily,
                       fontWeight: 400,
-                      fontSize: "25px",
-                      lineHeight: "32px",
+                      fontSize: { xs: "20px", md: "22px", lg: "25px" },
+                      lineHeight: 1.2,
                       letterSpacing: "0%",
                       textTransform: "uppercase",
                       color: "#0A0A0A",
@@ -192,8 +192,8 @@ const AwardsBenefitsSection = () => {
                       sx={{
                         fontFamily: polySans.style.fontFamily,
                         fontWeight: 400,
-                        fontSize: "20px",
-                        lineHeight: "22px",
+                        fontSize: { xs: "16px", md: "18px", lg: "20px" },
+                        lineHeight: 1.3,
                         letterSpacing: "0%",
                         color: "#5C5C5C",
                         textAlign: "center",

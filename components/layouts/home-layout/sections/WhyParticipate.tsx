@@ -224,10 +224,10 @@ const WhyParticipateSection = () => {
               sx={{
                 position: "relative",
                 width: "100%",
-                height: { xs: 320, sm: 380, md: 600 },
+                height: { xs: 280, sm: 380, md: 450, lg: 600 },
                 display: "flex",
                 justifyContent: "center",
-                transform: { xs: "none", md: "scale(1.15)" },
+                transform: { xs: "none", lg: "scale(1.15)" },
                 mb: { xs: 2, md: 0 },
               }}
             >

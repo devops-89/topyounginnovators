@@ -54,8 +54,11 @@ const IdeaWhatSection = () => {
                 xs: "100%",
                 lg: "518px",
               },
+              maxWidth: "100%",
               height: {
-                xs: "420px",
+                xs: "320px",
+                sm: "400px",
+                md: "480px",
                 lg: "572px",
               },
               position: "relative",
@@ -88,6 +91,7 @@ const IdeaWhatSection = () => {
                 xs: "100%",
                 lg: "560px",
               },
+              maxWidth: "100%",
 
               height: {
                 xs: "auto",
@@ -110,10 +114,12 @@ const IdeaWhatSection = () => {
                 fontWeight: 400,
                 fontSize: {
                   xs: "30px",
+                  md: "34px",
                   lg: "40px",
                 },
                 lineHeight: {
                   xs: "42px",
+                  md: "52px",
                   lg: "62px",
                 },
                 letterSpacing: "-0.03em",
@@ -136,11 +142,13 @@ const IdeaWhatSection = () => {
                 fontFamily: poppins.style.fontFamily,
                 fontWeight: 400,
                 fontSize: {
-                  xs: "18px",
+                  xs: "16px",
+                  md: "18px",
                   lg: "22px",
                 },
                 lineHeight: {
                   xs: "30px",
+                  md: "32px",
                   lg: "35px",
                 },
                 letterSpacing: "-0.02em",
