@@ -7,7 +7,11 @@ export interface INavItem extends ILink {
 
 export const NAV_ITEMS: INavItem[] = [
   {
-    label: "What's the Idea?",
+    label: "Global Headlines",
+    href: "/#global-headlines",
+  },
+  {
+    label: "What's the Idea",
     href: "/#idea",
   },
   {

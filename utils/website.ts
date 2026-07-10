@@ -1,17 +1,7 @@
-import React from "react";
-import { IWebsiteData } from "./types";
+import { ClipboardList, Facebook, FileText, HelpCircle, Instagram, Lightbulb, Linkedin, Mail, MapPin, MessageSquare, Microscope, Phone, Puzzle, Twitter, Users, Youtube, } from "lucide-react";
 import { ASSETS } from "./assets";
 import { Colors } from "./enum";
-import {
-  Medal,
-  GraduationCap,
-  Rocket,
-  
-  Lock,
-  Target,
-} from "lucide-react";
-import {Users,Lightbulb,HelpCircle,MessageSquare,FileText,Puzzle,ClipboardList,Microscope,} from "lucide-react";
-import { Crown, DollarSign, Trophy, Award, Facebook, Instagram, Linkedin, Twitter, Youtube, Mail, Phone, MapPin } from "lucide-react";
+import { IWebsiteData } from "./types";
 
 export const WEBSITE_DATA: IWebsiteData = {
   home: {
@@ -57,7 +47,7 @@ export const WEBSITE_DATA: IWebsiteData = {
           title: "Submit Your Innovation",
           description: "Submit your innovation by filling out the Entry Submission Form.",
         },
-         {
+        {
           stepLabel: "Step - 04",
           title: "Evaluation of Entries",
           description: "A distinguished panel of judges, including experts from NASA, will evaluate the entries and shortlist individuals and teams based on the judging criteria.",
@@ -72,7 +62,161 @@ export const WEBSITE_DATA: IWebsiteData = {
           title: "Win Prestigious Awards",
           description: `The winner will receive the title of "America's Top Young Innovator" along with awards in other categories, giving them the opportunity to shine on the global stage. `,
         },
-        
+
+      ],
+    },
+    globalHeadlines: {
+      title: "Winners of Top Young Innovators",
+      subtitle: "Making Global Headlines",
+      groups: [
+        {
+          year: "2025-26",
+          articles: [
+            {
+              publisher: "Business Insider",
+              date: "Dec 09, 2025",
+              image: ASSETS.IMAGES.HEADLINE_BUSINESS_INSIDER,
+              href: "https://markets.businessinsider.com/news/stocks/teen-cto-s-mental-health-app-wins-america-s-top-young-innovator-2025-1035631559",
+            },
+            {
+              publisher: "The Washington Times",
+              date: "October, 2025",
+              image: ASSETS.IMAGES.HEADLINE_WASHINGTON_TIMES,
+              href: "https://www.washingtontimes.com/sponsored/high-school-students-lead-mental-health-innovation-americas-top-young-innovators-2025/",
+            },
+            {
+              publisher: "Yahoo Finance",
+              date: "March 06, 2026",
+              image: ASSETS.IMAGES.HEADLINE_YAHOO_FINANCE,
+              href: "https://finance.yahoo.com/news/teen-ctos-mental-health-app-034500414.html",
+            },
+            {
+              publisher: "AP News",
+              date: "March 06, 2026",
+              image: ASSETS.IMAGES.HEADLINE_AP_NEWS,
+              href: "https://apnews.com/press-release/access-newswire/teen-ctos-mental-health-app-wins-americas-top-young-innovator-2025-2c908502ebdecef2a8527b0def8a3a3c",
+            },
+          ],
+        },
+        {
+          year: "2024-25",
+          articles: [
+            {
+              publisher: "Business Insider",
+              date: "October 09, 2024",
+              image: ASSETS.IMAGES.HEADLINE_BUSINESS_INSIDER,
+              href: "https://markets.businessinsider.com/news/stocks/top-young-innovator-announces-dallasbased-hisham-ahmad-as-americas-top-young-innovator-2024-1033833169",
+            },
+            {
+              publisher: "The Washington Times",
+              date: "October, 2024",
+              image: ASSETS.IMAGES.HEADLINE_WASHINGTON_TIMES,
+              href: "https://www.washingtontimes.com/sponsored/discoverstem-celebrates-hisham-ahmads-win-americas-top-innovator-2024/",
+            },
+            {
+              publisher: "Yahoo Finance",
+              date: "October 12, 2024",
+              image: ASSETS.IMAGES.HEADLINE_YAHOO_FINANCE,
+              href: "https://finance.yahoo.com/news/retransmission-top-young-innovator-announces-231700537.html",
+            },
+            {
+              publisher: "AP News",
+              date: "October 12, 2024",
+              image: ASSETS.IMAGES.HEADLINE_AP_NEWS,
+              href: "https://apnews.com/press-release/newsfile/dallas-1bda79363f4e2bb8ef7303ca0bb1cc3f",
+            },
+            {
+              publisher: "The Globe And Mail",
+              date: "October 11, 2024",
+              image: ASSETS.IMAGES.HEADLINE_GLOBE_AND_MAIL,
+              href: "http://theglobeandmail.com/investing/markets/markets-news/Newsfile/29005654/retransmission-top-young-innovator-announces-dallas-based-hisham-ahmad-as-americas-top-young-innovator-2024/",
+            },
+            {
+              publisher: "Financial Post",
+              date: "October 11, 2024",
+              image: ASSETS.IMAGES.HEADLINE_FINANCIAL_POST,
+              href: "http://financialpost.com/newsfile/226492-retransmission-top-young-innovator-announces-dallasbased-hisham-ahmad-as-americas-top-young-innovator-2024",
+            },
+            {
+              publisher: "National Post",
+              date: "October 11, 2024",
+              image: ASSETS.IMAGES.HEADLINE_NATIONAL_POST,
+              href: "https://nationalpost.com/newsfile/226492-retransmission-top-young-innovator-announces-dallasbased-hisham-ahmad-as-americas-top-young-innovator-2024",
+            },
+            {
+              publisher: "Khaleej Times",
+              date: "October 11, 2024",
+              image: ASSETS.IMAGES.HEADLINE_KHALEEJ_TIMES,
+              href: "https://www.khaleejtimes.com/kt-network/ali-humaid-al-loughani-wins-best-innovation-in-robotics-category-award-at-americas-top-young-innova",
+            },
+            {
+              publisher: "Gulf Today",
+              date: "October 11, 2024",
+              image: ASSETS.IMAGES.HEADLINE_GULF_TODAY,
+              href: "https://www.gulftoday.ae/news/2024/10/13/emirati-innovator-ali-humaid-al-loughani-honored-at-america-top-young-innovators-2024-awards",
+            },
+            {
+              publisher: "Wallstreet Online",
+              date: "October 11, 2024",
+              image: ASSETS.IMAGES.HEADLINE_WALLSTREET_ONLINE,
+              href: "https://www.wallstreet-online.de/nachricht/18584990-retransmission-top-young-innovator-announces-dallas-based-hisham-ahmad-as-america-s-top-young-innovator-2024",
+            },
+            {
+              publisher: "Yahoo Finance Spain",
+              date: "October 12, 2024",
+              image: ASSETS.IMAGES.HEADLINE_YAHOO_FINANCE_SPAIN,
+              href: "https://es.finance.yahoo.com/news/retransmission-top-young-innovator-announces-231700537.html",
+            },
+            {
+              publisher: "Yahoo Finance Canada",
+              date: "October 12, 2024",
+              image: ASSETS.IMAGES.HEADLINE_YAHOO_FINANCE_CA,
+              href: "https://ca.finance.yahoo.com/news/retransmission-top-young-innovator-announces-231700537.html",
+            },
+            {
+              publisher: "Yahoo Finance Italy",
+              date: "October 12, 2024",
+              image: ASSETS.IMAGES.HEADLINE_YAHOO_FINANCE_ITALY,
+              href: "https://it.finance.yahoo.com/news/retransmission-top-young-innovator-announces-231700537.html",
+            },
+            {
+              publisher: "Yahoo Finance Taiwan",
+              date: "October 12, 2024",
+              image: ASSETS.IMAGES.HEADLINE_YAHOO_FINANCE_TAIWAN,
+              href: "https://tw.stock.yahoo.com/news/retransmission-top-young-innovator-announces-231700537.html",
+            },
+            {
+              publisher: "Toronto Sun",
+              date: "October 11, 2024",
+              image: ASSETS.IMAGES.HEADLINE_TORONTO_SUN,
+              href: "https://torontosun.com/newsfile/226492-retransmission-top-young-innovator-announces-dallasbased-hisham-ahmad-as-americas-top-young-innovator-2024",
+            },
+            {
+              publisher: "Vancouver Sun",
+              date: "October 11, 2024",
+              image: ASSETS.IMAGES.HEADLINE_VANCOUVER_SUN,
+              href: "https://vancouversun.com/newsfile/226492-retransmission-top-young-innovator-announces-dallasbased-hisham-ahmad-as-americas-top-young-innovator-2024",
+            },
+            {
+              publisher: "Digital Journal",
+              date: "October 11, 2024",
+              image: ASSETS.IMAGES.HEADLINE_DIGITAL_JOURNAL,
+              href: "https://www.digitaljournal.com/pr/news/newsfile/retransmission-top-young-innovator-announces-1770080132.html",
+            },
+            {
+              publisher: "The Chronicle Journal",
+              date: "October 11, 2024",
+              image: ASSETS.IMAGES.HEADLINE_CHRONICLE_JOURNAL,
+              href: "https://markets.chroniclejournal.com/chroniclejournal/article/newsfile-2024-10-11-retransmission-top-young-innovator-announces-dallas-based-hisham-ahmad-as-americas-top-young-innovator-2024",
+            },
+            {
+              publisher: "Barchart",
+              date: "October 11, 2024",
+              image: ASSETS.IMAGES.HEADLINE_BARCHART,
+              href: "https://www.barchart.com/story/news/29005653/retransmission-top-young-innovator-announces-dallas-based-hisham-ahmad-as-americas-top-young-innovator-2024",
+            },
+          ],
+        },
       ],
     },
   },
@@ -140,10 +284,17 @@ To help participants bring their ideas to life, we’ve partnered with one of th
         {
           title: "America's Top Young Innovators",
           image: ASSETS.IMAGES.ABOUT_GLOBAL_USA,
+          href: "https://dev.america.topyounginnovators.org/",
         },
         {
           title: "UAE's Top Young Innovators",
           image: ASSETS.IMAGES.ABOUT_GLOBAL_UAE,
+          href: "https://uae.topyounginnovators.com",
+        },
+        {
+          title: "India's Top Young Innovators",
+          image: ASSETS.IMAGES.ABOUT_GLOBAL_INDIA,
+          href: "https://india.topyounginnovators.com",
         },
       ],
     },
@@ -154,7 +305,7 @@ To help participants bring their ideas to life, we’ve partnered with one of th
       description: "Empowering young innovators worldwide with expert guidance and real-world innovation training.",
       images: [
         ASSETS.IMAGES.ABOUT_CLOSE_UP,
-        ASSETS.IMAGES.ABOUT_CLOSE_UP, 
+        ASSETS.IMAGES.ABOUT_CLOSE_UP,
         ASSETS.IMAGES.ABOUT_GROUP_LAPTOP,
       ],
       features: [
@@ -216,31 +367,31 @@ To help participants bring their ideas to life, we’ve partnered with one of th
       title: "Awards for the Innovators",
       description: "Celebrating the exceptional achievements of young innovators across the nation.",
       items: [
-        { 
-          index: "01", 
-          labelTop: "Win The Prestigious Title of", 
-          labelMain: "AMERICA'S TOP YOUNG INNOVATOR", 
-          Icon: ASSETS.IMAGES.ICON_CROWN 
+        {
+          index: "01",
+          labelTop: "Win The Prestigious Title of",
+          labelMain: "AMERICA'S TOP YOUNG INNOVATOR",
+          Icon: ASSETS.IMAGES.ICON_CROWN
         },
-        { 
-          index: "02", 
-          labelTop: "Cash Prize Worth", 
-          labelMain: "USD 3,000", 
-          labelBottom: " for the winning individual/ team", 
-          Icon: ASSETS.IMAGES.ICON_CASH 
+        {
+          index: "02",
+          labelTop: "Cash Prize Worth",
+          labelMain: "USD 3,000",
+          labelBottom: " for the winning individual/ team",
+          Icon: ASSETS.IMAGES.ICON_CASH
         },
-        { 
-          index: "03", 
-          labelTop: "Filing of a", 
-          labelMain: "US PATENT", 
-          labelBottom: "for your Innovation", 
-          Icon: ASSETS.IMAGES.ICON_PATENT 
+        {
+          index: "03",
+          labelTop: "Filing of a",
+          labelMain: "US PATENT",
+          labelBottom: "for your Innovation",
+          Icon: ASSETS.IMAGES.ICON_PATENT
         },
-        { 
-          index: "04", 
-          labelMain: "Awards", 
-          labelBottom: "for the Winners in Different Categories", 
-          Icon: ASSETS.IMAGES.ICON_TROPHY 
+        {
+          index: "04",
+          labelMain: "Awards",
+          labelBottom: "for the Winners in Different Categories",
+          Icon: ASSETS.IMAGES.ICON_TROPHY
         },
       ],
     },
@@ -305,22 +456,16 @@ To help participants bring their ideas to life, we’ve partnered with one of th
     sparkle: "Get In Touch",
     title: "Contact Us",
     description: "If you have any questions about the competition, innovation camp, or obtaining a US patent, please fill out the form below with your details and inquiry.\n\nOur team will get back to you as soon as possible.",
-    subjects: [
-      { id: "general-1", label: "General Inquiry" },
-      { id: "general-2", label: "General Inquiry" },
-      { id: "general-3", label: "General Inquiry" },
-    ],
     infoSnippets: [
       "I want to convert my idea into a US patent.",
       "I want to register for the FREE Innovation Camp to prepare for the America's Top Young Innovators Challenge.",
     ],
-     newUpdate:"Enrollment for the FREE Innovation Camp 2025 is now closed. Stay tuned for 2026 registration updates.",
+    newUpdate: "Enrollment for the FREE Innovation Camp 2025 is now closed. Stay tuned for 2026 registration updates.",
     form: {
       firstName: "First Name",
       lastName: "Last Name",
       email: "Email",
       phone: "Phone Number",
-      subjectLabel: "Select Subject?",
       message: "Message",
       submitBtn: "Submit",
     },
@@ -461,11 +606,11 @@ To help participants bring their ideas to life, we’ve partnered with one of th
           question: "Is team participation allowed?",
           answer: "Yes, you can participate as a team of up to 5 members.",
         },
-        { 
+        {
           question: "Can an individual submit more than one entry?",
           answer: "Yes. A participant can submit up to three entries."
         },
-        { 
+        {
           question: "On what criteria are submissions evaluated?",
           answer: "Submissions are evaluated based on three main criteria - Unique Idea (50%), Scientific & Technical Knowledge (30%), and Quality of Entry & Presentation (20%)."
         },
@@ -509,414 +654,414 @@ To help participants bring their ideas to life, we’ve partnered with one of th
     },
   },
 
-innovation:{
-innovationCampData: {
-  sparkle: "Sponsored By DiscoverSTEM Foundation",
-  headline: "Free\nInnovation Camp",
-  description:
-    "Enrollment For The FREE Innovation Camp 2025 Is Closed. Stay Tuned For Updates On The Innovation Camp 2026.",
-  buttonText: "See Event Recap",
+  innovation: {
+    innovationCampData: {
+      sparkle: "Sponsored By DiscoverSTEM Foundation",
+      headline: "Free\nInnovation Camp",
+      description:
+        "Enrollment For The FREE Innovation Camp 2025 Is Closed. Stay Tuned For Updates On The Innovation Camp 2026.",
+      buttonText: "See Event Recap",
 
-  sliderImages: [
-    ASSETS.IMAGES.HERO1,
-    ASSETS.IMAGES.HERO2,
-    ASSETS.IMAGES.HERO3,
-    ASSETS.IMAGES.HERO4,
-    
-  ],
+      sliderImages: [
+        ASSETS.IMAGES.HERO1,
+        ASSETS.IMAGES.HERO2,
+        ASSETS.IMAGES.HERO3,
+        ASSETS.IMAGES.HERO4,
 
-  paragraph1:
-    `Innovation Is Not An Easy Task. We Understand That As A Young Student, You Might Need Some Support To Come Up With An Idea Or Already Have An Idea That Needs Refinement Before Submitting It To The Competition. One Of The Objectives Of This Competition Is To Foster A Culture Of Innovation, Creativity And Problem-Solving Among Young Kids. We Have Partnered With DiscoverSTEM, A US National Award Winning Organization To Conduct An Innovation Camp For The Participants Of "America's Top Young Innovators"`,
-
-  paragraph2:
-    "This Guided Innovation Camp Is Designed To Equip Students With The Mindset And Skills Needed To Innovate. Through Interactive Session Led By Experts From DiscoverSTEM Will Learn How To Identify The Real-World Problem, Analyze These Problems Using Structured Thinking Patterns, Learn Idea Generation And Brainstorming Techniques, Perform Root-Cause Analysis And Gap Analysis To Be Able To Innovate A Novel And Patentable Solution. Whether A Student Is Starting Fresh Or Looking To Strengthen An Existing Idea, The Camp Provides A Clear, Supportive Path To Turn Creative Thinking Into Competition-Ready Innovation.",
-
-  note:
-    "This Innovation Camp Will Be Offered Online. If You Live In The Dallas Fort Worth (DFW) Area, You Can Attend The Innovation Camp In Person, Subject To Seat Availability.",
-},
-
-InnovationInfoCard:[
-  {
-    label: "FEE",
-    title: "FREE",
-    description:
-      "Innovation Camp is FREE to join, and is sponsored by DiscoverSTEM Foundation.",
-  },
-  {
-    label: "TIME COMMITMENT",
-    title: "1 Hour / day",
-    description:
-      "• 5 days (Monday – Friday)\n• Total camp duration = 10 hours\n• Online mode\n• In-person (if you live in DFW)",
-  },
-  {
-    label: "ELIGIBILITY",
-    title: "10–22 years",
-    description:
-      "Kids between 10–22 years of age are accepted",
-  },
-  {
-    label: "ENROLLMENT DEADLINE",
-    title: "Sep 30, 2026",
-    description:
-      "Enrollment for the FREE Innovation Camp 2025 is closed. Stay tuned for updates on the Innovation Camp 2026.",
-  },
-],
-
-ModuleItem:[
-  {
-    title: "Introduction & Team Building",
-    desc: "Build collaborative foundations and learn to work effectively in innovation teams.",
-    level: "BEGINNER",
-    duration: "2 weeks",
-    Icon: Users,
-  },
-  {
-    title: "Introduction to Innovation",
-    desc: "Discover the principles, mindset, and processes that drive innovative thinking.",
-    level: "BEGINNER",
-    duration: "3 weeks",
-    Icon: Lightbulb,
-  },
-  {
-    title: "How to Think Like an Innovator",
-    desc: "Master asking the right questions and finding meaningful answers.",
-    level: "INTERMEDIATE",
-    duration: "4 weeks",
-    Icon: HelpCircle,
-  },
-  {
-    title: "Brainstorming & Persuasion",
-    desc: "Generate breakthrough ideas and communicate them with clarity and confidence.",
-    level: "INTERMEDIATE",
-    duration: "3 weeks",
-    Icon: MessageSquare,
-  },
-  {
-    title: "Introduction to Patents",
-    desc: "Learn how to protect intellectual property and navigate the patent landscape.",
-    level: "INTERMEDIATE",
-    duration: "2 weeks",
-    Icon: FileText,
-  },
-  {
-    title: "Research & Problem Dividing",
-    desc: "Break down complex problems into manageable components for effective research.",
-    level: "ADVANCED",
-    duration: "4 weeks",
-    Icon: Puzzle,
-  },
-  {
-    title: "Establishing Research Statements",
-    desc: "Craft precise problem statements that drive focused, impactful research.",
-    level: "ADVANCED",
-    duration: "3 weeks",
-    Icon: ClipboardList,
-  },
-  {
-    title: "The Logic of Scientific Discovery",
-    desc: "Apply scientific reasoning to validate hypotheses and uncover new insights.",
-    level: "ADVANCED",
-    duration: "5 weeks",
-    Icon: Microscope,
-  },
-],
-
-LearningOutcomesData :{
-  sparkle: "Develop Skills",
-
-  title: "Learning Outcomes",
-
-  description:
-    "You Will Develop Skills Like Critical Thinking, Logical Analysis, Reasoning, Different Types Of Brainstorming, Experiment Designing To Test A Hypothesis, And Writing A Problem Statement For Research. You Will Also Learn To Analyze Problems, Generate Ideas, And Evaluate Ideas To Find The Best One.",
-},
-
-},
-
-patent:{
-
-PatentIdea:{
-
-  sparkle: "Get A United States Patents",
-
-  title: "Turn Your Idea Into A US\nPatent",
-
-  subtitle:
-    "We Start With Your Passion. We End With A Patent.",
-
-  image: ASSETS.IMAGES.PATENT_PREVIEW,
-
-  paragraph1Prefix: "Has It Ever Happened To You",
-
-  paragraph1:
-    "– You Had A Powerful Idea, Something Truly Game-Changing, And Months Later, You Find Someone Else Built It, Launched It, And Is Making Money From It.",
-
-  paragraph2:
-    "You’re Not Alone. Everyone Has A Great Idea At Some Point In Life, But Most Don’t Know How To Proceed With It, What To Do Next To Protect It. We Help Turn Your Rough Concepts Into Patentable Inventions. Our Team Of Innovation Mentors, Technology Experts And Elite U.S. Patent Attorneys Guides You From Idea To Protection, So Your Creativity Gets The Credit And Potential It Deserves.",
-
-  footerText:
-    "Don’t Let Your Idea Slip Away. Protect It. Patent It. Profit From It.",
-
-},
-
-PatentMatterCard:[
-  {
-    title: "Elite Global Recognition",
-    desc: "Only 0.2% people in the world hold a patent. Earning one sets you apart and places you among a global elite of real-world innovators.",
-    Icon: ASSETS.IMAGES.PATENT_TROPHY,
-  },
-  {
-    title: "Impactful College Applications",
-    desc: "A patent is a testimony of your creativity and problem solving skills. It is a powerful extracurricular to add to your profile.",
-    Icon: ASSETS.IMAGES.PATENT_EDUCATION,
-  },
-  {
-    title: "Turn Ideas into Businesses",
-    desc: "Your idea could be the next big startup. With a patent, you can build your own product, partner with companies, or attract investors.",
-    Icon: ASSETS.IMAGES.PATENT_ROCKET,
-  },
-  {
-    title: "Earn While You Learn",
-    desc: "Patents can generate passive income by licensing your invention to companies. Yes, even while you’re still in school.",
-    Icon: ASSETS.IMAGES.PATENT_MONEY,
-  },
-  {
-    title: "Protect What You Create",
-    desc: "Without a patent, anyone can copy your idea. With one, your invention is legally protected and truly yours.",
-    Icon: ASSETS.IMAGES.PATENT_LOCK,
-  },
-  {
-    title: "Gain Recognition & Make an Impact",
-    desc: "Young inventors with patents get featured in media, win awards, and become role models for innovation and creativity.",
-    Icon: ASSETS.IMAGES.PATENT_GLOBAL,
-  },
-],
-
-BigData:{
-  sparkle: "Which One Are You",
-
-  title: "Who Is This For",
-
-  description: "Anyone With A Spark Of Curiosity Or A Big Idea",
-
-  items: [
-    {
-      title1: "STUDENTS WITH",
-      title2: "IDEAS",
-    },
-    {
-      title1: "PARENTS GUIDING",
-      title2: "YOUNG INNOVATORS",
-    },
-    {
-      title1: "HOBBYISTS AND",
-      title2: "TINKERERS",
-    },
-  ],
-},
-
-CaseStudiesData: {
-  sparkle: "Read In Details",
-
-  title: "Case Studies",
-
-  items: [
-    {
-      title: "Relay-based system to launch a projectile",
-      award:
-        "Winner - 1st Prize, NASA Ames Space Settlement Challenge — 2018",
-      image: ASSETS.IMAGES.PATENT_THERMAL,
-      awardImage: ASSETS.IMAGES.PATENT_AWARD,
-      patentLink: "#",
-      certificateLink: "#",
-    },
-    {
-      title: "Relay-based system to launch a projectile",
-      award:
-        "Winner - 1st Prize, NASA Ames Space Settlement Challenge — 2018",
-      image: ASSETS.IMAGES.PATENT_THERMAL,
-      awardImage: ASSETS.IMAGES.PATENT_AWARD,
-      patentLink: "#",
-      certificateLink: "#",
-    },
-    {
-      title: "Relay-based system to launch a projectile",
-      award:
-        "Winner - 1st Prize, NASA Ames Space Settlement Challenge — 2018",
-      image: ASSETS.IMAGES.PATENT_THERMAL,
-      awardImage: ASSETS.IMAGES.PATENT_AWARD,
-      patentLink: "#",
-      certificateLink: "#",
-    },
-    {
-      title: "Relay-based system to launch a projectile",
-      award:
-        "Winner - 1st Prize, NASA Ames Space Settlement Challenge — 2018",
-      image: ASSETS.IMAGES.PATENT_THERMAL,
-      awardImage: ASSETS.IMAGES.PATENT_AWARD,
-      patentLink: "#",
-      certificateLink: "#",
-    },
-  ],
-},
-PatentFaq: {
-  sparkle: "FAQs",
-
-  title: "Frequently Asked Questions",
-
-  description:
-    "We know hiring can feel overwhelming, so we’ve gathered the top questions in one place to make your experience smooth and stress-free.",
-
-  buttonText: "More FAQs",
-
-  items: [
-    {
-      question: "What is Top Young Innovators?",
-      answer:
-        "Top Young Innovators is a global platform that encourages students to develop innovative solutions to real-world problems through STEM, creativity, and critical thinking challenges.",
-    },
-    {
-      question: "How do I submit my idea or project?",
-      answer:
-        "You can submit your idea or project through the official registration or submission form provided on the website.",
-    },
-    {
-      question: "What types of projects are accepted?",
-      answer:
-        "Projects related to innovation, STEM, problem-solving, creativity, technology, sustainability, and real-world impact are accepted.",
-    },
-    {
-      question: "Is there any registration fee?",
-      answer:
-        "Please check the registration details on the website for the latest fee information.",
-    },
-    {
-      question: "What benefits do participants get?",
-      answer:
-        "Participants get exposure, learning opportunities, expert guidance, and a chance to showcase their innovative ideas.",
-    },
-  ],
-},
-
-Nurturing:  {
-  sparkle: "Nurturing",
-
-  title: "Nurturing Young Inventors",
-
-  videoUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID",
-
-  items: [
-    {
-      prefix: "The ",
-      highlight: "Only Organization",
-      suffix:
-        " In The World That Nurtures Young Minds To Convert Vague Ideas Into Patentable Inventions",
-    },
-    {
-      highlight: "330+",
-      suffix: " Students With Successful Patent Granted In 5 Years.",
-    },
-    {
-      prefix: "Nurturing ",
-      highlight: "1 Inventor Every 6 Days!",
-    },
-    {
-      prefix: "Team Of Elite ",
-      highlight: "Innovation Mentors",
-      suffix: ", Technology Experts And US Patent Attorneys",
-    },
-    {
-      prefix:
-        "Trusted By Parents, Recognized By The Media And Awarded By The ",
-      highlight: "US Government",
-    },
-    {
-      prefix: "Partnership With ",
-      highlight: "DiscoverSTEM",
-      suffix:
-        " – Leading Innovation, Research & Entrepreneurship Organization",
-    },
-  ],
-},
-
-PatentServiceData:{
-  sparkle: "Helping You Get Patent",
-
-  title: "Our End-To-End Patent Service",
-
-  steps: [
-    {
-      number: "1",
-      title: "Discovery & NDA",
-      desc: "We begin with your area of interest or idea. A Non-Disclosure Agreement (NDA) is signed to protect your intellectual property right from the start.",
-    },
-    {
-      number: "2",
-      title: "Idea Evaluation & Patentability Assessment",
-      desc: "Our IP experts and US patent attorneys evaluate the idea for:",
-      points: ["Novelty", "Non-obviousness", "Utility"],
-      bottomText: "We also conduct prior art search.",
-    },
-    {
-      number: "3",
-      title: "Idea Development & Innovation Coaching",
-      desc: "Work 1-on-1 with:",
-      points: [
-        "Technology & Innovation Experts",
-        "US-based IP Team",
-        "DiscoverSTEM Mentors",
       ],
-      bottomText:
-        "We shape, refine, and strengthen your idea for the highest patent success probability.",
+
+      paragraph1:
+        `Innovation Is Not An Easy Task. We Understand That As A Young Student, You Might Need Some Support To Come Up With An Idea Or Already Have An Idea That Needs Refinement Before Submitting It To The Competition. One Of The Objectives Of This Competition Is To Foster A Culture Of Innovation, Creativity And Problem-Solving Among Young Kids. We Have Partnered With DiscoverSTEM, A US National Award Winning Organization To Conduct An Innovation Camp For The Participants Of "America's Top Young Innovators"`,
+
+      paragraph2:
+        "This Guided Innovation Camp Is Designed To Equip Students With The Mindset And Skills Needed To Innovate. Through Interactive Session Led By Experts From DiscoverSTEM Will Learn How To Identify The Real-World Problem, Analyze These Problems Using Structured Thinking Patterns, Learn Idea Generation And Brainstorming Techniques, Perform Root-Cause Analysis And Gap Analysis To Be Able To Innovate A Novel And Patentable Solution. Whether A Student Is Starting Fresh Or Looking To Strengthen An Existing Idea, The Camp Provides A Clear, Supportive Path To Turn Creative Thinking Into Competition-Ready Innovation.",
+
+      note:
+        "This Innovation Camp Will Be Offered Online. If You Live In The Dallas Fort Worth (DFW) Area, You Can Attend The Innovation Camp In Person, Subject To Seat Availability.",
     },
-    {
-      number: "4",
-      title: "Patent Drafting & Innovation",
-      desc: "We begin with your area of interest or idea. A Non-Disclosure Agreement (NDA) is signed to protect your intellectual property right from the start.",
-    },
-  ],
-},
 
-SuccessStoriesData:{
-  sparkle: "Real Stories",
+    InnovationInfoCard: [
+      {
+        label: "FEE",
+        title: "FREE",
+        description:
+          "Innovation Camp is FREE to join, and is sponsored by DiscoverSTEM Foundation.",
+      },
+      {
+        label: "TIME COMMITMENT",
+        title: "1 Hour / day",
+        description:
+          "• 5 days (Monday – Friday)\n• Total camp duration = 10 hours\n• Online mode\n• In-person (if you live in DFW)",
+      },
+      {
+        label: "ELIGIBILITY",
+        title: "10–22 years",
+        description:
+          "Kids between 10–22 years of age are accepted",
+      },
+      {
+        label: "ENROLLMENT DEADLINE",
+        title: "Sep 30, 2026",
+        description:
+          "Enrollment for the FREE Innovation Camp 2025 is closed. Stay tuned for updates on the Innovation Camp 2026.",
+      },
+    ],
 
-  title: "Success Stories",
+    ModuleItem: [
+      {
+        title: "Introduction & Team Building",
+        desc: "Build collaborative foundations and learn to work effectively in innovation teams.",
+        level: "BEGINNER",
+        duration: "2 weeks",
+        Icon: Users,
+      },
+      {
+        title: "Introduction to Innovation",
+        desc: "Discover the principles, mindset, and processes that drive innovative thinking.",
+        level: "BEGINNER",
+        duration: "3 weeks",
+        Icon: Lightbulb,
+      },
+      {
+        title: "How to Think Like an Innovator",
+        desc: "Master asking the right questions and finding meaningful answers.",
+        level: "INTERMEDIATE",
+        duration: "4 weeks",
+        Icon: HelpCircle,
+      },
+      {
+        title: "Brainstorming & Persuasion",
+        desc: "Generate breakthrough ideas and communicate them with clarity and confidence.",
+        level: "INTERMEDIATE",
+        duration: "3 weeks",
+        Icon: MessageSquare,
+      },
+      {
+        title: "Introduction to Patents",
+        desc: "Learn how to protect intellectual property and navigate the patent landscape.",
+        level: "INTERMEDIATE",
+        duration: "2 weeks",
+        Icon: FileText,
+      },
+      {
+        title: "Research & Problem Dividing",
+        desc: "Break down complex problems into manageable components for effective research.",
+        level: "ADVANCED",
+        duration: "4 weeks",
+        Icon: Puzzle,
+      },
+      {
+        title: "Establishing Research Statements",
+        desc: "Craft precise problem statements that drive focused, impactful research.",
+        level: "ADVANCED",
+        duration: "3 weeks",
+        Icon: ClipboardList,
+      },
+      {
+        title: "The Logic of Scientific Discovery",
+        desc: "Apply scientific reasoning to validate hypotheses and uncover new insights.",
+        level: "ADVANCED",
+        duration: "5 weeks",
+        Icon: Microscope,
+      },
+    ],
 
-  stories: [
-    {
-      image: ASSETS.IMAGES.PATENT_SUCCESS,
-      title:
-        "Madhalasa Iyer: From Teen Researcher to Global Problem Solver",
+    LearningOutcomesData: {
+      sparkle: "Develop Skills",
+
+      title: "Learning Outcomes",
 
       description:
-        "From winning global writing awards to publishing scientific research, Madhalasa Iyer is proof that compassion and curiosity can fuel real-world impact",
+        "You Will Develop Skills Like Critical Thinking, Logical Analysis, Reasoning, Different Types Of Brainstorming, Experiment Designing To Test A Hypothesis, And Writing A Problem Statement For Research. You Will Also Learn To Analyze Problems, Generate Ideas, And Evaluate Ideas To Find The Best One.",
+    },
 
-      points: [
-        "TEDx and EarthX Speaker",
-        "Accepted to Princeton University (Ivy League)",
-        "Author of Award-Winning Children's Book Motley",
-        "2 US Patents Granted",
+  },
+
+  patent: {
+
+    PatentIdea: {
+
+      sparkle: "Get A United States Patents",
+
+      title: "Turn Your Idea Into A US\nPatent",
+
+      subtitle:
+        "We Start With Your Passion. We End With A Patent.",
+
+      image: ASSETS.IMAGES.PATENT_PREVIEW,
+
+      paragraph1Prefix: "Has It Ever Happened To You",
+
+      paragraph1:
+        "– You Had A Powerful Idea, Something Truly Game-Changing, And Months Later, You Find Someone Else Built It, Launched It, And Is Making Money From It.",
+
+      paragraph2:
+        "You’re Not Alone. Everyone Has A Great Idea At Some Point In Life, But Most Don’t Know How To Proceed With It, What To Do Next To Protect It. We Help Turn Your Rough Concepts Into Patentable Inventions. Our Team Of Innovation Mentors, Technology Experts And Elite U.S. Patent Attorneys Guides You From Idea To Protection, So Your Creativity Gets The Credit And Potential It Deserves.",
+
+      footerText:
+        "Don’t Let Your Idea Slip Away. Protect It. Patent It. Profit From It.",
+
+    },
+
+    PatentMatterCard: [
+      {
+        title: "Elite Global Recognition",
+        desc: "Only 0.2% people in the world hold a patent. Earning one sets you apart and places you among a global elite of real-world innovators.",
+        Icon: ASSETS.IMAGES.PATENT_TROPHY,
+      },
+      {
+        title: "Impactful College Applications",
+        desc: "A patent is a testimony of your creativity and problem solving skills. It is a powerful extracurricular to add to your profile.",
+        Icon: ASSETS.IMAGES.PATENT_EDUCATION,
+      },
+      {
+        title: "Turn Ideas into Businesses",
+        desc: "Your idea could be the next big startup. With a patent, you can build your own product, partner with companies, or attract investors.",
+        Icon: ASSETS.IMAGES.PATENT_ROCKET,
+      },
+      {
+        title: "Earn While You Learn",
+        desc: "Patents can generate passive income by licensing your invention to companies. Yes, even while you’re still in school.",
+        Icon: ASSETS.IMAGES.PATENT_MONEY,
+      },
+      {
+        title: "Protect What You Create",
+        desc: "Without a patent, anyone can copy your idea. With one, your invention is legally protected and truly yours.",
+        Icon: ASSETS.IMAGES.PATENT_LOCK,
+      },
+      {
+        title: "Gain Recognition & Make an Impact",
+        desc: "Young inventors with patents get featured in media, win awards, and become role models for innovation and creativity.",
+        Icon: ASSETS.IMAGES.PATENT_GLOBAL,
+      },
+    ],
+
+    BigData: {
+      sparkle: "Which One Are You",
+
+      title: "Who Is This For",
+
+      description: "Anyone With A Spark Of Curiosity Or A Big Idea",
+
+      items: [
+        {
+          title1: "STUDENTS WITH",
+          title2: "IDEAS",
+        },
+        {
+          title1: "PARENTS GUIDING",
+          title2: "YOUNG INNOVATORS",
+        },
+        {
+          title1: "HOBBYISTS AND",
+          title2: "TINKERERS",
+        },
       ],
     },
-    {
-      image: ASSETS.IMAGES.PATENT_SUCCESS,
-      title:
-        "Madhalasa Iyer: From Teen Researcher to Global Problem Solver",
+
+    CaseStudiesData: {
+      sparkle: "Read In Details",
+
+      title: "Case Studies",
+
+      items: [
+        {
+          title: "Relay-based system to launch a projectile",
+          award:
+            "Winner - 1st Prize, NASA Ames Space Settlement Challenge — 2018",
+          image: ASSETS.IMAGES.PATENT_THERMAL,
+          awardImage: ASSETS.IMAGES.PATENT_AWARD,
+          patentLink: "#",
+          certificateLink: "#",
+        },
+        {
+          title: "Relay-based system to launch a projectile",
+          award:
+            "Winner - 1st Prize, NASA Ames Space Settlement Challenge — 2018",
+          image: ASSETS.IMAGES.PATENT_THERMAL,
+          awardImage: ASSETS.IMAGES.PATENT_AWARD,
+          patentLink: "#",
+          certificateLink: "#",
+        },
+        {
+          title: "Relay-based system to launch a projectile",
+          award:
+            "Winner - 1st Prize, NASA Ames Space Settlement Challenge — 2018",
+          image: ASSETS.IMAGES.PATENT_THERMAL,
+          awardImage: ASSETS.IMAGES.PATENT_AWARD,
+          patentLink: "#",
+          certificateLink: "#",
+        },
+        {
+          title: "Relay-based system to launch a projectile",
+          award:
+            "Winner - 1st Prize, NASA Ames Space Settlement Challenge — 2018",
+          image: ASSETS.IMAGES.PATENT_THERMAL,
+          awardImage: ASSETS.IMAGES.PATENT_AWARD,
+          patentLink: "#",
+          certificateLink: "#",
+        },
+      ],
+    },
+    PatentFaq: {
+      sparkle: "FAQs",
+
+      title: "Frequently Asked Questions",
 
       description:
-        "From winning global writing awards to publishing scientific research, Madhalasa Iyer is proof that compassion and curiosity can fuel real-world impact",
+        "We know hiring can feel overwhelming, so we’ve gathered the top questions in one place to make your experience smooth and stress-free.",
 
-      points: [
-        "TEDx and EarthX Speaker",
-        "Accepted to Princeton University (Ivy League)",
-        "Author of Award-Winning Children's Book Motley",
-        "2 US Patents Granted",
+      buttonText: "More FAQs",
+
+      items: [
+        {
+          question: "What is Top Young Innovators?",
+          answer:
+            "Top Young Innovators is a global platform that encourages students to develop innovative solutions to real-world problems through STEM, creativity, and critical thinking challenges.",
+        },
+        {
+          question: "How do I submit my idea or project?",
+          answer:
+            "You can submit your idea or project through the official registration or submission form provided on the website.",
+        },
+        {
+          question: "What types of projects are accepted?",
+          answer:
+            "Projects related to innovation, STEM, problem-solving, creativity, technology, sustainability, and real-world impact are accepted.",
+        },
+        {
+          question: "Is there any registration fee?",
+          answer:
+            "Please check the registration details on the website for the latest fee information.",
+        },
+        {
+          question: "What benefits do participants get?",
+          answer:
+            "Participants get exposure, learning opportunities, expert guidance, and a chance to showcase their innovative ideas.",
+        },
       ],
     },
-  ],
-},
+
+    Nurturing: {
+      sparkle: "Nurturing",
+
+      title: "Nurturing Young Inventors",
+
+      videoUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID",
+
+      items: [
+        {
+          prefix: "The ",
+          highlight: "Only Organization",
+          suffix:
+            " In The World That Nurtures Young Minds To Convert Vague Ideas Into Patentable Inventions",
+        },
+        {
+          highlight: "330+",
+          suffix: " Students With Successful Patent Granted In 5 Years.",
+        },
+        {
+          prefix: "Nurturing ",
+          highlight: "1 Inventor Every 6 Days!",
+        },
+        {
+          prefix: "Team Of Elite ",
+          highlight: "Innovation Mentors",
+          suffix: ", Technology Experts And US Patent Attorneys",
+        },
+        {
+          prefix:
+            "Trusted By Parents, Recognized By The Media And Awarded By The ",
+          highlight: "US Government",
+        },
+        {
+          prefix: "Partnership With ",
+          highlight: "DiscoverSTEM",
+          suffix:
+            " – Leading Innovation, Research & Entrepreneurship Organization",
+        },
+      ],
+    },
+
+    PatentServiceData: {
+      sparkle: "Helping You Get Patent",
+
+      title: "Our End-To-End Patent Service",
+
+      steps: [
+        {
+          number: "1",
+          title: "Discovery & NDA",
+          desc: "We begin with your area of interest or idea. A Non-Disclosure Agreement (NDA) is signed to protect your intellectual property right from the start.",
+        },
+        {
+          number: "2",
+          title: "Idea Evaluation & Patentability Assessment",
+          desc: "Our IP experts and US patent attorneys evaluate the idea for:",
+          points: ["Novelty", "Non-obviousness", "Utility"],
+          bottomText: "We also conduct prior art search.",
+        },
+        {
+          number: "3",
+          title: "Idea Development & Innovation Coaching",
+          desc: "Work 1-on-1 with:",
+          points: [
+            "Technology & Innovation Experts",
+            "US-based IP Team",
+            "DiscoverSTEM Mentors",
+          ],
+          bottomText:
+            "We shape, refine, and strengthen your idea for the highest patent success probability.",
+        },
+        {
+          number: "4",
+          title: "Patent Drafting & Innovation",
+          desc: "We begin with your area of interest or idea. A Non-Disclosure Agreement (NDA) is signed to protect your intellectual property right from the start.",
+        },
+      ],
+    },
+
+    SuccessStoriesData: {
+      sparkle: "Real Stories",
+
+      title: "Success Stories",
+
+      stories: [
+        {
+          image: ASSETS.IMAGES.PATENT_SUCCESS,
+          title:
+            "Madhalasa Iyer: From Teen Researcher to Global Problem Solver",
+
+          description:
+            "From winning global writing awards to publishing scientific research, Madhalasa Iyer is proof that compassion and curiosity can fuel real-world impact",
+
+          points: [
+            "TEDx and EarthX Speaker",
+            "Accepted to Princeton University (Ivy League)",
+            "Author of Award-Winning Children's Book Motley",
+            "2 US Patents Granted",
+          ],
+        },
+        {
+          image: ASSETS.IMAGES.PATENT_SUCCESS,
+          title:
+            "Madhalasa Iyer: From Teen Researcher to Global Problem Solver",
+
+          description:
+            "From winning global writing awards to publishing scientific research, Madhalasa Iyer is proof that compassion and curiosity can fuel real-world impact",
+
+          points: [
+            "TEDx and EarthX Speaker",
+            "Accepted to Princeton University (Ivy League)",
+            "Author of Award-Winning Children's Book Motley",
+            "2 US Patents Granted",
+          ],
+        },
+      ],
+    },
 
 
-}
+  }
 
 
 

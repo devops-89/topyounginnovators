@@ -28,7 +28,7 @@ const Navbar = () => {
   const [mobileOpenDropdown, setMobileOpenDropdown] = useState<string | null>(
     null
   );
-  const [countryAnchorEl, setCountryAnchorEl] = useState<null | HTMLElement>(null);
+
 
   const handleDesktopDropdownOpen = (
     event: React.MouseEvent<HTMLElement>,
@@ -180,89 +180,7 @@ const Navbar = () => {
               ))}
             </MuiMenu>
 
-            <Box
-              sx={{
-                display: { xs: "none", lg: "flex" },
-                justifyContent: "flex-end",
-                position: "relative",
-              }}
-              onMouseEnter={(e) => setCountryAnchorEl(e.currentTarget)}
-              onMouseLeave={() => setCountryAnchorEl(null)}
-            >
-              <Button
-                variant="text"
-                endIcon={
-                  <ChevronDown
-                    size={18}
-                    style={{
-                      transform: Boolean(countryAnchorEl) ? "rotate(180deg)" : "rotate(0deg)",
-                      transition: "transform 0.2s ease",
-                    }}
-                  />
-                }
-                sx={{
-                  px: 1,
-                  py: 0.5,
-                  textTransform: "none",
-                  fontFamily: ibmPlexSans.style.fontFamily,
-                  fontWeight: 500,
-                  fontSize: "14px",
-                  color: COLORS.BLACK,
-                  "&:hover": {
-                    color: COLORS.SECONDARY,
-                    backgroundColor: "transparent",
-                  },
-                }}
-              >
-                Select Country
-              </Button>
 
-              <MuiMenu
-                anchorEl={countryAnchorEl}
-                open={Boolean(countryAnchorEl)}
-                onClose={() => setCountryAnchorEl(null)}
-                disableScrollLock={true}
-                disableAutoFocusItem={true}
-                autoFocus={false}
-                slotProps={{
-                  list: {
-                    onMouseLeave: () => setCountryAnchorEl(null),
-                  },
-                  paper: {
-                    sx: {
-                      mt: 1,
-                      borderRadius: "12px",
-                      boxShadow: "0 10px 30px rgba(0,0,0,0.12)",
-                      minWidth: 150,
-                      pointerEvents: "auto",
-                    },
-                  }
-                }}
-                sx={{ pointerEvents: "none" }}
-              >
-                <MenuItem
-                  component={Link}
-                  href="https://india.topyounginnovators.com"
-                  sx={{ fontFamily: ibmPlexSans.style.fontFamily, fontSize: "14px", py: 1.2 }}
-                >
-                  India
-                </MenuItem>
-                <MenuItem
-                  component={Link}
-                  href="https://dev.america.topyounginnovators.org/"
-                  sx={{ fontFamily: ibmPlexSans.style.fontFamily, fontSize: "14px", py: 1.2 }}
-                >
-                  USA
-                </MenuItem>
-                <MenuItem
-                  component={Link}
-                  href="https://uae.topyounginnovators.com"
-                  sx={{ fontFamily: ibmPlexSans.style.fontFamily, fontSize: "14px", py: 1.2 }}
-                >
-                  UAE
-                </MenuItem>
-              </MuiMenu>
-            </Box>
 
             <IconButton
               onClick={() => setOpen(true)}
@@ -377,86 +295,7 @@ const Navbar = () => {
               );
             })}
 
-            <Box>
-              <Stack
-                direction="row"
-                alignItems="center"
-                justifyContent="space-between"
-                onClick={() =>
-                  setMobileOpenDropdown(mobileOpenDropdown === "Select Country" ? null : "Select Country")
-                }
-                sx={{
-                  cursor: "pointer",
-                  color: COLORS.BLACK,
-                }}
-              >
-                <Typography
-                  sx={{
-                    fontFamily: ibmPlexSans.style.fontFamily,
-                    fontWeight: 500,
-                    fontSize: "18px",
-                  }}
-                >
-                  Select Country
-                </Typography>
-                <ChevronDown
-                  size={18}
-                  style={{
-                    transform: mobileOpenDropdown === "Select Country" ? "rotate(180deg)" : "rotate(0deg)",
-                    transition: "transform 0.2s ease",
-                  }}
-                />
-              </Stack>
-              <Collapse in={mobileOpenDropdown === "Select Country"} timeout="auto" unmountOnExit>
-                <Stack spacing={1.5} sx={{ pl: 2, pt: 2 }}>
-                  <Typography
-                    component={Link}
-                    href="https://india.topyounginnovators.com"
-                    onClick={() => setOpen(false)}
-                    sx={{
-                      fontFamily: ibmPlexSans.style.fontFamily,
-                      fontWeight: 500,
-                      fontSize: "15px",
-                      textDecoration: "none",
-                      color: COLORS.TEXT_MUTED,
-                      "&:hover": { color: COLORS.SECONDARY },
-                    }}
-                  >
-                    India
-                  </Typography>
-                  <Typography
-                    component={Link}
-                    href="https://dev.america.topyounginnovators.org/"
-                    onClick={() => setOpen(false)}
-                    sx={{
-                      fontFamily: ibmPlexSans.style.fontFamily,
-                      fontWeight: 500,
-                      fontSize: "15px",
-                      textDecoration: "none",
-                      color: COLORS.TEXT_MUTED,
-                      "&:hover": { color: COLORS.SECONDARY },
-                    }}
-                  >
-                    USA
-                  </Typography>
-                  <Typography
-                    component={Link}
-                    href="https://uae.topyounginnovators.com"
-                    onClick={() => setOpen(false)}
-                    sx={{
-                      fontFamily: ibmPlexSans.style.fontFamily,
-                      fontWeight: 500,
-                      fontSize: "15px",
-                      textDecoration: "none",
-                      color: COLORS.TEXT_MUTED,
-                      "&:hover": { color: COLORS.SECONDARY },
-                    }}
-                  >
-                    UAE
-                  </Typography>
-                </Stack>
-              </Collapse>
-            </Box>
+
           </Stack>
         </Box>
       </Drawer>

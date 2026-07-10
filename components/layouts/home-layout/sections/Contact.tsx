@@ -19,7 +19,7 @@ import { Colors, CONSTANTS } from "@/utils/enum";
 import { poppins, ibmPlexSans } from "@/utils/fonts";
 import { WEBSITE_DATA } from "@/utils/website";
 import SparkleLabel from "@/components/widgets/common/SparkleLabel";
-import BlurText from "@/components/widgets/common/BlurText";
+import ScrollReveal from "@/components/widgets/common/ScrollReveal";
 
 const fieldSx = {
   "& .MuiInputBase-root:before": { borderBottomColor: "#A9A9A9" },
@@ -42,7 +42,6 @@ const fieldSx = {
 const { contact } = WEBSITE_DATA;
 
 const ContactSection = () => {
-  const [subject, setSubject] = useState(contact.subjects[0].id);
   const [selectedSnippets, setSelectedSnippets] = useState<number[]>([]);
 
   const handleSnippetToggle = (idx: number) => {
@@ -92,34 +91,40 @@ const ContactSection = () => {
 
         <Grid container spacing={{ xs: 5, md: 8 }} alignItems="flex-start">
           <Grid size={{ xs: 12, md: 5 }}>
-            <BlurText
-              text={contact.title}
-              sx={{
-                fontFamily: poppins.style.fontFamily,
-                fontWeight: 700,
-                fontSize: { xs: 30, sm: 34, md: 40 },
-                color: Colors.BLACK,
-                letterSpacing: "-0.4px",
-                mb: 2,
-                lineHeight: { xs: 1.25, md: 1.2 },
-                textAlign: { xs: "center", md: "left" },
-                justifyContent: { xs: "center", md: "flex-start" },
-              }}
-            />
+            <ScrollReveal>
+              <Typography
+                component="h2"
+                sx={{
+                  fontFamily: poppins.style.fontFamily,
+                  fontWeight: 700,
+                  fontSize: { xs: 30, sm: 34, md: 40 },
+                  color: Colors.BLACK,
+                  letterSpacing: "-0.4px",
+                  mb: 2,
+                  lineHeight: { xs: 1.25, md: 1.2 },
+                  textAlign: { xs: "center", md: "left" },
+                  justifyContent: { xs: "center", md: "flex-start" },
+                }}
+              >
+                {contact.title}
+              </Typography>
+            </ScrollReveal>
 
-            <Typography
-              sx={{
-                fontFamily: ibmPlexSans.style.fontFamily,
-                fontSize: { xs: 16, md: 18 },
-                color: Colors.TEXT_MUTED,
-                lineHeight: { xs: "28px", md: "35px" },
-                mb: { xs: 3, md: 4 },
-                whiteSpace: "pre-line",
-                textAlign: { xs: "center", md: "left" },
-              }}
-            >
-              {contact.description}
-            </Typography>
+            <ScrollReveal delay={0.2}>
+              <Typography
+                sx={{
+                  fontFamily: ibmPlexSans.style.fontFamily,
+                  fontSize: { xs: 16, md: 18 },
+                  color: Colors.TEXT_MUTED,
+                  lineHeight: { xs: "28px", md: "35px" },
+                  mb: { xs: 3, md: 4 },
+                  whiteSpace: "pre-line",
+                  textAlign: { xs: "center", md: "left" },
+                }}
+              >
+                {contact.description}
+              </Typography>
+            </ScrollReveal>
 
             <Stack spacing={{ xs: 2, md: 3 }} sx={{ mt: { xs: 3, md: 6 } }}>
               {contact.infoSnippets.map((snippet, idx) => (
@@ -175,141 +180,91 @@ const ContactSection = () => {
           </Grid>
 
           <Grid size={{ xs: 12, md: 7 }}>
-            <Box sx={{ p: { xs: 0, md: 2 } }}>
-              <Grid container spacing={{ xs: 3, md: 4 }}>
-                <Grid size={{ xs: 12, sm: 6 }}>
-                  <TextField
-                    fullWidth
-                    variant="standard"
-                    label={contact.form.firstName}
-                    sx={fieldSx}
-                  />
-                </Grid>
+            <ScrollReveal delay={0.4}>
+              <Box sx={{ p: { xs: 0, md: 2 } }}>
+                <Grid container spacing={{ xs: 3, md: 4 }}>
+                  <Grid size={{ xs: 12, sm: 6 }}>
+                    <TextField
+                      fullWidth
+                      variant="standard"
+                      label={contact.form.firstName}
+                      sx={fieldSx}
+                    />
+                  </Grid>
 
-                <Grid size={{ xs: 12, sm: 6 }}>
-                  <TextField
-                    fullWidth
-                    variant="standard"
-                    label={contact.form.lastName}
-                    sx={fieldSx}
-                  />
-                </Grid>
+                  <Grid size={{ xs: 12, sm: 6 }}>
+                    <TextField
+                      fullWidth
+                      variant="standard"
+                      label={contact.form.lastName}
+                      sx={fieldSx}
+                    />
+                  </Grid>
 
-                <Grid size={{ xs: 12, sm: 6 }}>
-                  <TextField
-                    fullWidth
-                    variant="standard"
-                    label={contact.form.email}
-                    sx={fieldSx}
-                  />
-                </Grid>
+                  <Grid size={{ xs: 12, sm: 6 }}>
+                    <TextField
+                      fullWidth
+                      variant="standard"
+                      label={contact.form.email}
+                      sx={fieldSx}
+                    />
+                  </Grid>
 
-                <Grid size={{ xs: 12, sm: 6 }}>
-                  <TextField
-                    fullWidth
-                    variant="standard"
-                    label={contact.form.phone}
-                    sx={fieldSx}
-                  />
-                </Grid>
+                  <Grid size={{ xs: 12, sm: 6 }}>
+                    <TextField
+                      fullWidth
+                      variant="standard"
+                      label={contact.form.phone}
+                      sx={fieldSx}
+                    />
+                  </Grid>
 
-                <Grid size={{ xs: 12 }}>
-                  <Typography
-                    sx={{
-                      fontFamily: poppins.style.fontFamily,
-                      fontWeight: 700,
-                      fontSize: { xs: 18, md: 20 },
-                      color: Colors.BLACK,
-                      mb: 1.5,
-                    }}
-                  >
-                    {contact.form.subjectLabel}
-                  </Typography>
 
-                  <RadioGroup
-                    row
-                    value={subject}
-                    onChange={(e) => setSubject(e.target.value)}
-                    sx={{
-                      gap: { xs: 1, md: 4 },
-                      flexDirection: { xs: "column", sm: "row" },
-                      alignItems: { xs: "flex-start", sm: "center" },
-                    }}
-                  >
-                    {contact.subjects.map((s) => (
-                      <FormControlLabel
-                        key={s.id}
-                        value={s.id}
-                        control={
-                          <Radio
-                            sx={{
-                              color: "#D0D0D0",
-                              "&.Mui-checked": {
-                                color: Colors.SECONDARY,
-                              },
-                            }}
-                          />
+                  <Grid size={{ xs: 12 }}>
+                    <TextField
+                      fullWidth
+                      variant="standard"
+                      label={contact.form.message}
+                      sx={fieldSx}
+                    />
+                  </Grid>
+
+                  <Grid size={{ xs: 12 }}>
+                    <Button
+                      variant="contained"
+                      endIcon={<ArrowUpRight size={18} />}
+                      sx={{
+                        borderRadius: "50px",
+                        backgroundColor: Colors.SECONDARY,
+                        fontFamily: poppins.style.fontFamily,
+                        fontWeight: 600,
+                        textTransform: "none",
+                        "&:hover": { backgroundColor: Colors.PRIMARY },
+
+                        // Responsive Sizing (Unchanged above 768px)
+                        width: "fit-content",
+                        height: 40,
+                        fontSize: "14px",
+                        px: 2.5,
+                        "@media (min-width: 768px)": {
+                          width: "auto",
+                          height: 52,
+                          fontSize: "15px",
+                          px: 3,
+                        },
+                        "@media (min-width: 900px)": { // md breakpoint
+                          height: 60,
+                          fontSize: "16px",
+                          px: 4,
                         }
-                        label={
-                          <Typography
-                            sx={{
-                              fontFamily: poppins.style.fontFamily,
-                              fontSize: { xs: 15, md: 16 },
-                              color: Colors.BLACK,
-                            }}
-                          >
-                            {s.label}
-                          </Typography>
-                        }
-                      />
-                    ))}
-                  </RadioGroup>
+                      }}
+                    >
+                      {contact.form.submitBtn}
+                    </Button>
+                  </Grid>
                 </Grid>
-
-                <Grid size={{ xs: 12 }}>
-                  <TextField
-                    fullWidth
-                    variant="standard"
-                    label={contact.form.message}
-                    sx={fieldSx}
-                  />
-                </Grid>
-
-                <Grid size={{ xs: 12 }}>
-                  <Button
-                    variant="contained"
-                    endIcon={<ArrowUpRight size={18} />}
-                    sx={{
-                      borderRadius: "50px",
-                      backgroundColor: Colors.SECONDARY,
-                      fontFamily: poppins.style.fontFamily,
-                      fontWeight: 600,
-                      textTransform: "none",
-                      "&:hover": { backgroundColor: Colors.PRIMARY },
-
-                      // Responsive Sizing (Unchanged above 768px)
-                      width: "fit-content",
-                      height: 40,
-                      fontSize: "14px",
-                      px: 2.5,
-                      "@media (min-width: 768px)": {
-                        width: "auto",
-                        height: 52,
-                        fontSize: "15px",
-                        px: 3,
-                      },
-                      "@media (min-width: 900px)": { // md breakpoint
-                        height: 60,
-                        fontSize: "16px",
-                        px: 4,
-                      }
-                    }}
-                  >
-                    {contact.form.submitBtn}
-                  </Button>
-                </Grid>
-              </Grid>
-            </Box>
+              </Box>
+            </ScrollReveal>
           </Grid>
         </Grid>
       </Container>

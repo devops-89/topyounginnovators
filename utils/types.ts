@@ -96,6 +96,18 @@ export interface IFooterData {
   termsOfUse: string;
 }
 
+export interface IGlobalHeadlineArticle {
+  publisher: string;
+  image: string;
+  date: string;
+  href: string;
+}
+
+export interface IGlobalHeadlineGroup {
+  year: string;
+  articles: IGlobalHeadlineArticle[];
+}
+
 export interface IWebsiteData {
   home: {
     hero: {
@@ -121,6 +133,11 @@ export interface IWebsiteData {
       description: string;
       steps: IJourneyStep[];
     };
+    globalHeadlines?: {
+      title: string;
+      subtitle: string;
+      groups: IGlobalHeadlineGroup[];
+    };
   };
   submit: {
     hero: IHeroData;
@@ -144,7 +161,7 @@ export interface IWebsiteData {
       title: string;
       description: string;
       buttonText: string;
-      items: { title: string; image: any }[];
+      items: { title: string; image: any; href?: string }[];
     };
     partner: {
       sparkle: string;
@@ -168,7 +185,7 @@ export interface IWebsiteData {
       sparkle: string;
       title: string;
       description: string;
-      rules: any[]; 
+      rules: any[];
       buttonText: string;
       image: any;
       overlayText: string[];
@@ -177,12 +194,12 @@ export interface IWebsiteData {
       sparkle: string;
       title: string;
       description: string;
-      items: { 
-        index: string; 
-        labelTop?: string; 
-        labelMain: string; 
-        labelBottom?: string; 
-        Icon: any 
+      items: {
+        index: string;
+        labelTop?: string;
+        labelMain: string;
+        labelBottom?: string;
+        Icon: any
       }[];
     };
     youngMinds: {
@@ -220,15 +237,13 @@ export interface IWebsiteData {
     sparkle: string;
     title: string;
     description: string;
-    subjects: { id: string; label: string }[];
     infoSnippets: string[];
-    newUpdate:string;
+    newUpdate: string;
     form: {
       firstName: string;
       lastName: string;
       email: string;
       phone: string;
-      subjectLabel: string;
       message: string;
       submitBtn: string;
     };
@@ -308,146 +323,146 @@ export interface IWebsiteData {
   };
 
   innovation: {
-  innovationCampData: {
-    sparkle: string;
-    headline: string;
-    description: string;
-    buttonText: string;
+    innovationCampData: {
+      sparkle: string;
+      headline: string;
+      description: string;
+      buttonText: string;
 
-    sliderImages: string[];
+      sliderImages: string[];
 
-    paragraph1: string;
-    paragraph2: string;
+      paragraph1: string;
+      paragraph2: string;
 
-    note: string;
-  };
+      note: string;
+    };
 
-  InnovationInfoCard: {
-  label: string;
-  title: string;
-  description: string;
-}[];
+    InnovationInfoCard: {
+      label: string;
+      title: string;
+      description: string;
+    }[];
 
-ModuleItem :{
-  title: string;
-  desc: string;
-  level: string;
-  duration: string;
-  Icon: any;
-}[];
+    ModuleItem: {
+      title: string;
+      desc: string;
+      level: string;
+      duration: string;
+      Icon: any;
+    }[];
 
-LearningOutcomesData: {
-  sparkle: string;
-  title: string;
-  description: string;
-},
+    LearningOutcomesData: {
+      sparkle: string;
+      title: string;
+      description: string;
+    },
 
-}
-patent:{
+  }
+  patent: {
 
-PatentIdea:{
-  sparkle: string;
-  title: string;
-  subtitle: string;
-  image: any;
+    PatentIdea: {
+      sparkle: string;
+      title: string;
+      subtitle: string;
+      image: any;
 
-  paragraph1Prefix: string;
-  paragraph1: string;
+      paragraph1Prefix: string;
+      paragraph1: string;
 
-  paragraph2: string;
+      paragraph2: string;
 
-  footerText: string;
- 
-},
+      footerText: string;
 
-PatentMatterCard: {
-  title: string;
-  desc: string;
-  Icon: any;
-}[];
+    },
 
-BigData: {
-  sparkle: string;
-  title: string;
-  description: string;
+    PatentMatterCard: {
+      title: string;
+      desc: string;
+      Icon: any;
+    }[];
 
-  items: {
-    title1: string;
-    title2: string;
-  }[];
-},
+    BigData: {
+      sparkle: string;
+      title: string;
+      description: string;
 
-CaseStudiesData: {
-  sparkle: string;
-  title: string;
+      items: {
+        title1: string;
+        title2: string;
+      }[];
+    },
 
-  items: {
-    title: string;
-    award: string;
-    image: string;
-    awardImage: string;
-    patentLink: string;
-    certificateLink: string;
-  }[];
-},
+    CaseStudiesData: {
+      sparkle: string;
+      title: string;
 
-PatentFaq:{
-  sparkle: string;
-  title: string;
-  description: string;
-  buttonText: string;
+      items: {
+        title: string;
+        award: string;
+        image: string;
+        awardImage: string;
+        patentLink: string;
+        certificateLink: string;
+      }[];
+    },
 
-  items: {
-    question: string;
-    answer: string;
-  }[];
-},
+    PatentFaq: {
+      sparkle: string;
+      title: string;
+      description: string;
+      buttonText: string;
 
-Nurturing: {
-  sparkle: string;
-  title: string;
-  videoUrl?: string;
+      items: {
+        question: string;
+        answer: string;
+      }[];
+    },
 
-  items: {
-    prefix?: string;
-    highlight: string;
-    suffix?: string;
-  }[];
-},
+    Nurturing: {
+      sparkle: string;
+      title: string;
+      videoUrl?: string;
 
-PatentServiceData :{
-  sparkle: string;
-  title: string;
+      items: {
+        prefix?: string;
+        highlight: string;
+        suffix?: string;
+      }[];
+    },
 
-  steps: {
-    number: string;
-    title: string;
-    desc?: string;
-    points?: string[];
-    bottomText?: string;
-  }[];
-},
+    PatentServiceData: {
+      sparkle: string;
+      title: string;
 
-SuccessStoriesData: {
-  sparkle: string;
-  title: string;
+      steps: {
+        number: string;
+        title: string;
+        desc?: string;
+        points?: string[];
+        bottomText?: string;
+      }[];
+    },
 
-  stories: {
-    image: any;
-    title: string;
-    description: string;
-    points: string[];
-  }[];
-},
+    SuccessStoriesData: {
+      sparkle: string;
+      title: string;
 
-
+      stories: {
+        image: any;
+        title: string;
+        description: string;
+        points: string[];
+      }[];
+    },
 
 
 
 
 
 
-}
+
+
+  }
 
 }
 

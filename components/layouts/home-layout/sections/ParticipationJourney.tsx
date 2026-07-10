@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useRef, useEffect } from "react";
 import Image from "next/image";
 import { Box, Container, Stack, Typography, Button } from "@mui/material";
 import { ArrowLeft, ArrowRight } from "lucide-react";
@@ -9,9 +9,8 @@ import { Colors, CONSTANTS } from "@/utils/enum";
 import { poppins, ibmPlexSans } from "@/utils/fonts";
 import { WEBSITE_DATA } from "@/utils/website";
 import SparkleLabel from "@/components/widgets/common/SparkleLabel";
+import ScrollReveal from "@/components/widgets/common/ScrollReveal";
 import { ASSETS } from "@/utils/assets";
-import BlurText from "@/components/widgets/common/BlurText";
-import SplitText from "@/components/widgets/common/SplitText";
 
 const { participation } = WEBSITE_DATA.home;
 
@@ -19,19 +18,70 @@ const ParticipationJourneySection = () => {
   const [activeStep, setActiveStep] = React.useState(0);
   const totalSteps = participation.steps.length;
 
+  const scrollContainerRef = useRef<HTMLDivElement>(null);
+  const stepRefs = useRef<(HTMLDivElement | null)[]>([]);
+
   const handleNext = () => {
-    setActiveStep((prev) => Math.min(prev + 1, totalSteps - 1));
+    setActiveStep((prev) => {
+      const next = Math.min(prev + 1, totalSteps - 1);
+      scrollToStep(next);
+      return next;
+    });
   };
 
   const handlePrev = () => {
-    setActiveStep((prev) => Math.max(prev - 1, 0));
+    setActiveStep((prev) => {
+      const next = Math.max(prev - 1, 0);
+      scrollToStep(next);
+      return next;
+    });
   };
 
-  const pageIndex = Math.floor(activeStep / 3);
-  const startIdx = pageIndex * 3;
-  const orderedSteps = participation.steps
-    .map((step, index) => ({ ...step, originalIndex: index }))
-    .slice(startIdx, startIdx + 3);
+  const scrollToStep = (index: number) => {
+    if (stepRefs.current[index] && scrollContainerRef.current) {
+      stepRefs.current[index]?.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest",
+      });
+    }
+  };
+
+  const handleStepClick = (idx: number) => {
+    setActiveStep(idx);
+    scrollToStep(idx);
+  };
+
+  useEffect(() => {
+    const container = scrollContainerRef.current;
+    if (!container) return;
+
+    const handleScroll = () => {
+      const containerRect = container.getBoundingClientRect();
+      const centerY = containerRect.top + containerRect.height / 3;
+
+      let closestIdx = activeStep;
+      let minDistance = Infinity;
+
+      stepRefs.current.forEach((el, idx) => {
+        if (!el) return;
+        const rect = el.getBoundingClientRect();
+        const distance = Math.abs(rect.top - centerY);
+        if (distance < minDistance) {
+          minDistance = distance;
+          closestIdx = idx;
+        }
+      });
+
+      if (closestIdx !== activeStep) {
+        setActiveStep(closestIdx);
+      }
+    };
+
+    container.addEventListener("scroll", handleScroll);
+    return () => {
+      container.removeEventListener("scroll", handleScroll);
+    };
+  }, [activeStep]);
 
   return (
     <Box
@@ -95,8 +145,9 @@ const ParticipationJourneySection = () => {
           spacing={{ xs: 5, md: 8 }}
           alignItems="flex-start"
         >
-          <Box sx={{ flex: 1, minWidth: 0, width: "100%" }}>
-            <Box sx={{ mb: 1.5 }}>
+          <ScrollReveal>
+            <Box sx={{ flex: 1, minWidth: 0, width: "100%" }}>
+              <Box sx={{ mb: 1.5 }}>
               <SparkleLabel
                 text={participation.sparkle}
                 fontSize={18}
@@ -104,8 +155,7 @@ const ParticipationJourneySection = () => {
               />
             </Box>
 
-            <BlurText
-              text={participation.title}
+            <Typography
               sx={{
                 fontFamily: poppins.style.fontFamily,
                 fontWeight: 400,
@@ -115,10 +165,11 @@ const ParticipationJourneySection = () => {
                 mb: 1.5,
                 maxWidth: 600,
               }}
-            />
+            >
+              {participation.title}
+            </Typography>
 
-            <SplitText
-              text={participation.description}
+            <Typography
               sx={{
                 fontFamily: poppins.style.fontFamily,
                 fontWeight: 400,
@@ -128,8 +179,11 @@ const ParticipationJourneySection = () => {
                 maxWidth: 640,
                 mb: 2.5,
                 textAlign: { xs: "left", md: "justify" },
+                whiteSpace: "pre-wrap",
               }}
-            />
+            >
+              {participation.description}
+            </Typography>
 
             <Stack direction="row" spacing={1.5}>
               <Button
@@ -163,22 +217,29 @@ const ParticipationJourneySection = () => {
               >
                 <ArrowRight size={18} />
               </Button>
-            </Stack>
-          </Box>
+              </Stack>
+            </Box>
+          </ScrollReveal>
 
-          <Box
-            sx={{
-              flex: 1.5,
-              minWidth: 0,
-              position: "relative",
-              width: "100%",
+          <ScrollReveal delay={0.2} style={{ flex: 1.5, minWidth: 0, position: "relative", width: "100%" }}>
+            <Box
+              ref={scrollContainerRef}
+              sx={{
+                width: "100%",
+              maxHeight: { xs: "auto", md: "600px" },
+              overflowY: { xs: "visible", md: "auto" },
+              pr: { md: 2 },
+              msOverflowStyle: "none",
+              scrollbarWidth: "none",
+              "&::-webkit-scrollbar": {
+                display: "none",
+              },
             }}
           >
             <Stack direction="row" spacing={{ xs: 2, md: 4 }} alignItems="stretch">
               <Box sx={{ flex: 1 }}>
-                {orderedSteps.map((s, displayIdx) => {
-                  const idx = s.originalIndex;
-                  const isLast = displayIdx === orderedSteps.length - 1;
+                {participation.steps.map((s, idx) => {
+                  const isLast = idx === participation.steps.length - 1;
                   const isActive = idx === activeStep;
 
                   return (
@@ -186,6 +247,9 @@ const ParticipationJourneySection = () => {
                       key={s.stepLabel}
                       direction="row"
                       spacing={{ xs: 2, md: 5 }}
+                      ref={(el) => {
+                        stepRefs.current[idx] = el;
+                      }}
                     >
                       <Box
                         sx={{
@@ -206,7 +270,6 @@ const ParticipationJourneySection = () => {
                               : Colors.SECONDARY,
                             mt: 1.2,
                             zIndex: 2,
-                            transition: "background-color 0.3s ease",
                           }}
                         />
 
@@ -230,12 +293,11 @@ const ParticipationJourneySection = () => {
                             md: isLast ? 0 : 8,
                           },
                           opacity: isActive ? 1 : 0.6,
-                          transition: "opacity 0.3s ease",
                           minWidth: 0,
                         }}
                       >
                         <Box
-                          onClick={() => setActiveStep(idx)}
+                          onClick={() => handleStepClick(idx)}
                           sx={{
                             display: "inline-flex",
                             alignItems: "center",
@@ -251,7 +313,6 @@ const ParticipationJourneySection = () => {
                             backgroundColor: isActive
                               ? "rgba(0, 0, 128, 0.05)"
                               : "transparent",
-                            transition: "all 0.3s ease",
                           }}
                         >
                           <Typography
@@ -281,8 +342,7 @@ const ParticipationJourneySection = () => {
                           {s.title}
                         </Typography>
 
-                        <SplitText
-                          text={s.description}
+                        <Typography
                           sx={{
                             fontFamily: poppins.style.fontFamily,
                             fontWeight: 400,
@@ -290,8 +350,11 @@ const ParticipationJourneySection = () => {
                             color: Colors.TEXT_MUTED,
                             lineHeight: 1.6,
                             textAlign: { xs: "left", md: "justify" },
+                            whiteSpace: "pre-wrap",
                           }}
-                        />
+                        >
+                          {s.description}
+                        </Typography>
                       </Box>
 
                       <Box
@@ -313,7 +376,6 @@ const ParticipationJourneySection = () => {
                             right: 0,
                             height: idx < activeStep ? "100%" : (idx === activeStep ? "100%" : "0%"),
                             backgroundColor: Colors.PRIMARY,
-                            transition: "height 0.4s ease-out",
                           }}
                         />
                       </Box>
@@ -323,6 +385,7 @@ const ParticipationJourneySection = () => {
               </Box>
             </Stack>
           </Box>
+          </ScrollReveal>
         </Stack>
       </Container>
     </Box>

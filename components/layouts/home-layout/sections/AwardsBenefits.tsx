@@ -15,8 +15,7 @@ import {
 } from "@/utils/fonts";
 import { Colors } from "@/utils/enum";
 import { WEBSITE_DATA } from "@/utils/website";
-import BlurText from "@/components/widgets/common/BlurText";
-import SplitText from "@/components/widgets/common/SplitText";
+import ScrollReveal from "@/components/widgets/common/ScrollReveal";
 
 const AwardsBenefitsSection = () => {
   const { awards } = WEBSITE_DATA.challenge;
@@ -72,43 +71,51 @@ const AwardsBenefitsSection = () => {
               type="blue-star"
             />
 
-            <BlurText
-              text={awards.title}
-              sx={{
-                mt: "24px",
-                fontFamily: polySans.style.fontFamily,
-                fontWeight: 400,
-                fontSize: { xs: "28px", sm: "32px", md: "40px" },
-                lineHeight: { xs: 1.2, md: "57px" },
-                letterSpacing: "-0.03em",
-                color: "#111",
-                textAlign: "center",
-                justifyContent: "center",
-              }}
-            />
+            <ScrollReveal>
+              <Typography
+                component="h2"
+                sx={{
+                  mt: "24px",
+                  fontFamily: polySans.style.fontFamily,
+                  fontWeight: 400,
+                  fontSize: { xs: "28px", sm: "32px", md: "40px" },
+                  lineHeight: { xs: 1.2, md: "57px" },
+                  letterSpacing: "-0.03em",
+                  color: "#111",
+                  textAlign: "center",
+                  justifyContent: "center",
+                }}
+              >
+                {awards.title}
+              </Typography>
+            </ScrollReveal>
 
-            <SplitText
-              text={awards.description}
-              sx={{
-                mt: { xs: "16px", md: "24px" },
-                width: "100%",
-                maxWidth: "932px",
-                fontFamily: poppins.style.fontFamily,
-                fontWeight: 400,
-                fontSize: { xs: "16px", sm: "18px", md: "22px" },
-                lineHeight: { xs: 1.5, md: "30px" },
-                letterSpacing: "-0.02em",
-                color: "#666666",
-                textAlign: "center",
-              }}
-            />
+            <ScrollReveal delay={0.2}>
+              <Typography
+                sx={{
+                  mt: { xs: "16px", md: "24px" },
+                  width: "100%",
+                  maxWidth: "932px",
+                  fontFamily: poppins.style.fontFamily,
+                  fontWeight: 400,
+                  fontSize: { xs: "16px", sm: "18px", md: "22px" },
+                  lineHeight: { xs: 1.5, md: "30px" },
+                  letterSpacing: "-0.02em",
+                  color: "#666666",
+                  textAlign: "center",
+                }}
+              >
+                {awards.description}
+              </Typography>
+            </ScrollReveal>
           </Box>
 
-          <Grid
-            container
-            columnSpacing={4}
-            rowSpacing={6}
-          >
+          <ScrollReveal delay={0.4}>
+            <Grid
+              container
+              columnSpacing={4}
+              rowSpacing={6}
+            >
                         {awards.items.map((award, index) => (
               <Grid
                 key={index}
@@ -205,7 +212,8 @@ const AwardsBenefitsSection = () => {
                 </Box>
               </Grid>
             ))}
-          </Grid>
+            </Grid>
+          </ScrollReveal>
       </Container>
     </Box>
   );

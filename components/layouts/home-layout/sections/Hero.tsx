@@ -72,7 +72,7 @@ const HomeHeroSection = () => {
               text="Winner Of TOP YOUNG INNOVATORS"
               sx={{
                 width: "100%",
-                maxWidth: "508px",
+                whiteSpace: "nowrap",
                 fontFamily: `${polySans.style.fontFamily}, sans-serif`,
                 fontWeight: 400,
                 fontSize: {
@@ -95,6 +95,7 @@ const HomeHeroSection = () => {
               sx={{
                 width: "100%",
                 maxWidth: "472px",
+                textAlign: "left",
                 fontFamily: poppins.style.fontFamily,
                 fontWeight: 400,
                 fontSize: {
@@ -176,9 +177,12 @@ const HomeHeroSection = () => {
             }}
           >
             <Swiper
+              key="hero-swiper-loop"
               modules={[Pagination, Autoplay]}
               slidesPerView={1}
               spaceBetween={20}
+              loop={true}
+              speed={800}
               pagination={{
                 clickable: true,
               }}

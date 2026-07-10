@@ -7,8 +7,7 @@ import { poppins, ibmPlexSans } from "@/utils/fonts";
 import SparkleLabel from "@/components/widgets/common/SparkleLabel";
 import Image from "next/image";
 import { ASSETS } from "@/utils/assets";
-import BlurText from "@/components/widgets/common/BlurText";
-import SplitText from "@/components/widgets/common/SplitText";
+import ScrollReveal from "@/components/widgets/common/ScrollReveal";
 
 const featuresLeft = [
   {
@@ -103,15 +102,16 @@ const FeatureItem = ({
       {item.title}
     </Typography>
 
-    <SplitText
-      text={item.desc}
+    <Typography
       sx={{
         fontFamily: ibmPlexSans.style.fontFamily,
         fontSize: { xs: "16px", md: "20px" },
         color: Colors.TEXT_MUTED,
         lineHeight: { xs: 1.6, md: 1.5 },
       }}
-    />
+    >
+      {item.desc}
+    </Typography>
   </Box>
 );
 
@@ -150,33 +150,40 @@ const WhyParticipateSection = () => {
 
         <Grid container spacing={{ xs: 3, md: 10 }} alignItems="flex-start">
           <Grid size={{ xs: 12, md: 6 }}>
-            <BlurText
-              text="Why Participate in India’s Top Young Innovators?"
-              sx={{
-                fontFamily: poppins.style.fontFamily,
-                fontWeight: 400,
-                fontSize: { xs: "20px", sm: "24px", md: "28px" },
-                color: Colors.BLACK,
-                lineHeight: { xs: 1.25, md: 1.3 },
-                textAlign: { xs: "center", md: "left" },
-                justifyContent: { xs: "center", md: "flex-start" },
-              }}
-            />
+            <ScrollReveal>
+              <Typography
+                component="h2"
+                sx={{
+                  fontFamily: poppins.style.fontFamily,
+                  fontWeight: 400,
+                  fontSize: { xs: "20px", sm: "24px", md: "28px" },
+                  color: Colors.BLACK,
+                  lineHeight: { xs: 1.25, md: 1.3 },
+                  textAlign: { xs: "center", md: "left" },
+                  justifyContent: { xs: "center", md: "flex-start" },
+                }}
+              >
+                Why Participate in India’s Top Young Innovators?
+              </Typography>
+            </ScrollReveal>
           </Grid>
 
           <Grid size={{ xs: 12, md: 6 }}>
-            <SplitText
-              text="Gain exposure, mentorship, and the chance to become a globally celebrated young innovator."
-              sx={{
-                fontFamily: ibmPlexSans.style.fontFamily,
-                fontSize: { xs: "16px", md: "20px" },
-                fontWeight: 400,
-                color: Colors.TEXT_MUTED,
-                lineHeight: 1.6,
-                textAlign: { xs: "center", md: "right" },
-                mb: 1.5,
-              }}
-            />
+            <ScrollReveal delay={0.2}>
+              <Typography
+                sx={{
+                  fontFamily: ibmPlexSans.style.fontFamily,
+                  fontSize: { xs: "16px", md: "20px" },
+                  fontWeight: 400,
+                  color: Colors.TEXT_MUTED,
+                  lineHeight: 1.6,
+                  textAlign: { xs: "center", md: "right" },
+                  mb: 1.5,
+                }}
+              >
+                Gain exposure, mentorship, and the chance to become a globally celebrated young innovator.
+              </Typography>
+            </ScrollReveal>
           </Grid>
         </Grid>
 
@@ -188,15 +195,16 @@ const WhyParticipateSection = () => {
         >
           {/* Left Features */}
           <Grid size={{ xs: 12, md: 4 }} order={{ xs: 2, md: 1 }}>
-            <Box
-              sx={{
-                display: "flex",
-                flexDirection: "column",
-                justifyContent: "space-between",
-                height: "100%",
-                py: { md: 2 },
-              }}
-            >
+            <ScrollReveal delay={0.4}>
+              <Box
+                sx={{
+                  display: "flex",
+                  flexDirection: "column",
+                  justifyContent: "space-between",
+                  height: "100%",
+                  py: { md: 2 },
+                }}
+              >
               {featuresLeft.map((item, index) => (
                 <Box
                   key={index}
@@ -215,7 +223,8 @@ const WhyParticipateSection = () => {
                   <FeatureItem align="right" item={item} />
                 </Box>
               ))}
-            </Box>
+              </Box>
+            </ScrollReveal>
           </Grid>
 
           {/* Center Image */}
@@ -242,15 +251,16 @@ const WhyParticipateSection = () => {
 
           {/* Right Features */}
           <Grid size={{ xs: 12, md: 4 }} order={{ xs: 3, md: 3 }}>
-            <Box
-              sx={{
-                display: "flex",
-                flexDirection: "column",
-                justifyContent: "space-between",
-                height: "100%",
-                py: { md: 2 },
-              }}
-            >
+            <ScrollReveal delay={0.6}>
+              <Box
+                sx={{
+                  display: "flex",
+                  flexDirection: "column",
+                  justifyContent: "space-between",
+                  height: "100%",
+                  py: { md: 2 },
+                }}
+              >
               {featuresRight.map((item, index) => (
                 <Box
                   key={index}
@@ -269,7 +279,8 @@ const WhyParticipateSection = () => {
                   <FeatureItem align="left" item={item} />
                 </Box>
               ))}
-            </Box>
+              </Box>
+            </ScrollReveal>
           </Grid>
         </Grid>
       </Container>
