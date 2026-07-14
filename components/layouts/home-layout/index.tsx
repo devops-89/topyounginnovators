@@ -16,12 +16,24 @@ const HomeLayout = () => {
     <Box>
       <Hero />
       <GlobalHeadlinesSection />
-      <Box id="idea"><IdeaWhatSection /></Box>
-      <Box id="journey"><ParticipationJourneySection /></Box>
-      <Box id="awards"><AwardsBenefitsSection /></Box>
-      <Box id="why-participate"><WhyParticipateSection/></Box>
-      <Box id="competitions"><AboutCompetitionsSection/></Box>
-      <Box id="contact"><ContactSection/></Box>
+      <Box id="idea">
+        <IdeaWhatSection />
+      </Box>
+      <Box id="journey">
+        <ParticipationJourneySection />
+      </Box>
+      <Box id="awards">
+        <AwardsBenefitsSection />
+      </Box>
+      <Box id="why-participate">
+        <WhyParticipateSection />
+      </Box>
+      <Box id="competitions">
+        <AboutCompetitionsSection />
+      </Box>
+      <Box id="contact">
+        <ContactSection />
+      </Box>
       <Footer />
     </Box>
   );

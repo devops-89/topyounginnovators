@@ -107,7 +107,7 @@ const Navbar = () => {
                       sx={{
                         fontFamily: ibmPlexSans.style.fontFamily,
                         fontWeight: 500,
-                        fontSize: "14px",
+                        fontSize: "15px",
                       }}
                     >
                       {item.label}
@@ -134,7 +134,7 @@ const Navbar = () => {
                       sx={{
                         fontFamily: ibmPlexSans.style.fontFamily,
                         fontWeight: 500,
-                        fontSize: "14px",
+                        fontSize: "15px",
                       }}
                     >
                       {item.label}

@@ -73,7 +73,7 @@ const Header = () => {
                   sx={{ 
                     fontFamily: poppins.style.fontFamily,
                     fontWeight: 700,
-                    fontSize: "14px",
+                    fontSize: "15px",
                     letterSpacing: "0.5px"
                   }}
                 >
