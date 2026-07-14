@@ -19,7 +19,8 @@ const GlobalHeadlinesSection = () => {
       id="global-headlines"
       sx={{
         backgroundColor: Colors.WHITE,
-        py: { xs: 8, lg: 12 },
+        pt: "0px",
+        pb: { xs: "40px", md: "60px" },
       }}
     >
       <Container
@@ -58,8 +59,8 @@ const GlobalHeadlinesSection = () => {
           </Box>
         </ScrollReveal>
 
-        {globalHeadlines.groups.map((group) => (
-          <Box key={group.year} sx={{ mb: 8 }}>
+        {globalHeadlines.groups.map((group, idx) => (
+          <Box key={group.year} sx={{ mb: idx === globalHeadlines.groups.length - 1 ? 0 : 6 }}>
             <Typography
               component="h4"
               sx={{

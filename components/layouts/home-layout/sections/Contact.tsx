@@ -54,8 +54,7 @@ const ContactSection = () => {
     <Box
       sx={{
         backgroundColor: Colors.WHITE,
-        pt: { xs: 1, md: 12 },
-        pb: { xs: 6, md: 12 },
+        py: { xs: "40px", md: "60px" },
       }}
     >
       <Container
@@ -114,9 +113,9 @@ const ContactSection = () => {
               <Typography
                 sx={{
                   fontFamily: ibmPlexSans.style.fontFamily,
-                  fontSize: { xs: 16, md: 18 },
+                  fontSize: "15px",
                   color: Colors.TEXT_MUTED,
-                  lineHeight: { xs: "28px", md: "35px" },
+                  lineHeight: "26px",
                   mb: { xs: 3, md: 4 },
                   whiteSpace: "pre-line",
                   textAlign: { xs: "center", md: "left" },
@@ -148,13 +147,10 @@ const ContactSection = () => {
                   <Typography
                     sx={{
                       fontFamily: poppins.style.fontFamily,
-                      fontSize: { xs: 13, md: 14 },
+                      fontSize: "15px",
                       color: "#2F2F2F",
-                      letterSpacing: { xs: "0.4px", md: "1.08px" },
-                      lineHeight: {
-                        xs: "24px",
-                        md: idx === 0 ? "34px" : "28px",
-                      },
+                      letterSpacing: "0.2px",
+                      lineHeight: "26px",
                     }}
                   >
                     {snippet}
@@ -166,9 +162,9 @@ const ContactSection = () => {
             <Typography
               sx={{
                 fontFamily: ibmPlexSans.style.fontFamily,
-                fontSize: { xs: 16, md: 18 },
+                fontSize: "15px",
                 color: Colors.TEXT_MUTED,
-                lineHeight: { xs: "28px", md: "35px" },
+                lineHeight: "26px",
                 mb: 4,
                 whiteSpace: "pre-line",
                 mt: { xs: 4, md: 6 },

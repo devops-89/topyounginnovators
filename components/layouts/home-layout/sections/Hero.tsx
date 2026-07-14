@@ -21,8 +21,6 @@ const HomeHeroSection = () => {
         minHeight: "100vh",
         display: "flex",
         flexDirection: "column",
-
-        // soft radial glow top-center
         "&::before": {
           content: '""',
           position: "absolute",
@@ -244,7 +242,7 @@ const HomeHeroSection = () => {
             <Typography
               sx={{
                 fontFamily: poppins.style.fontFamily,
-                fontSize: { xs: "14px", md: "15px" },
+                fontSize: "15px",
                 lineHeight: "28px",
                 color: "#6B7280",
                 fontWeight: 400,

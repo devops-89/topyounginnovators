@@ -617,7 +617,7 @@ To help participants bring their ideas to life, we’ve partnered with one of th
       ],
     },
     footer: {
-      orgNameUSA: "America's Top Young Innovators",
+      orgNameUSA: "Top Young Innovators",
       orgNameUAE: "UAE's Top Young Innovators",
       hqLabelUSA: "USA Headquarters",
       hqLabelUAE: "UAE Headquarters",

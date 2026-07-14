@@ -43,10 +43,7 @@ const AwardsBenefitsSection = () => {
     <Box
       sx={{
         backgroundColor: Colors.WHITE,
-        py: {
-          xs: "80px",
-          lg: "120px",
-        },
+        py: { xs: "40px", md: "60px" },
       }}
     >
       <Container
@@ -98,9 +95,9 @@ const AwardsBenefitsSection = () => {
                   maxWidth: "932px",
                   fontFamily: poppins.style.fontFamily,
                   fontWeight: 400,
-                  fontSize: { xs: "16px", sm: "18px", md: "22px" },
-                  lineHeight: { xs: 1.5, md: "30px" },
-                  letterSpacing: "-0.02em",
+                  fontSize: "15px",
+                  lineHeight: "26px",
+                  letterSpacing: "-0.01em",
                   color: "#666666",
                   textAlign: "center",
                 }}
@@ -122,6 +119,7 @@ const AwardsBenefitsSection = () => {
                 size={{ xs: 12, sm: 6, lg: 3 }}
               >
                 <Box
+                  className="award-card"
                   sx={{
                     width: "100%",
                     maxWidth: "348px",
@@ -130,14 +128,64 @@ const AwardsBenefitsSection = () => {
                     flexDirection: "column",
                     alignItems: "center",
                     textAlign: "center",
+                    position: "relative",
+                    p: { xs: "20px 16px", md: "24px 20px" }, // reduced padding
+                    borderRadius: "24px",
+                    background: "linear-gradient(180deg, #FFFFFF 0%, #FAFBFD 100%)", // premium base gradient
+                    border: "1px solid rgba(28, 66, 130, 0.12)", // subtle blue-theme outline
+                    boxShadow: "0 8px 24px rgba(0, 0, 0, 0.02)",
+                    transition: "all 0.4s cubic-bezier(0.25, 1, 0.5, 1)",
+                    height: "100%",
+                    overflow: "hidden",
+                    zIndex: 1,
+
+                    "&:hover": {
+                      transform: "translateY(-6px)",
+                      background: "linear-gradient(180deg, #FFFFFF 0%, #F5F8FC 100%)", // soft blue tint on hover
+                      borderColor: "rgba(28, 66, 130, 0.35)", // prominent blue border on hover
+                      boxShadow: "0 16px 36px rgba(28, 66, 130, 0.08)", // glow drop-shadow on hover
+                      
+                      // Rotate/scale icon wrapper on hover
+                      "& .icon-wrapper": {
+                        transform: "scale(1.05) rotate(3deg)",
+                      },
+
+                      // Highlight title on hover
+                      "& .award-title": {
+                        color: "#1C4282", // blue brand color highlight
+                      }
+                    }
                   }}
                 >
-                  <Box
+                  {/* Pill Badge */}
+                  <Typography
                     sx={{
-                      width: { xs: "100px", md: "120px", lg: "140px" },
-                      height: { xs: "100px", md: "120px", lg: "140px" },
+                      fontFamily: poppins.style.fontFamily,
+                      fontSize: "11px",
+                      fontWeight: 700,
+                      color: "#1C4282",
+                      bgcolor: "rgba(28, 66, 130, 0.05)",
+                      border: "1px solid rgba(28, 66, 130, 0.12)",
+                      px: "14px",
+                      py: "5px",
+                      borderRadius: "999px",
+                      letterSpacing: "0.08em",
+                      textTransform: "uppercase",
+                      mb: "16px", // reduced margin bottom
+                    }}
+                  >
+                    Award {award.index}
+                  </Typography>
+
+                  {/* Icon Wrapper */}
+                  <Box
+                    className="icon-wrapper"
+                    sx={{
+                      width: { xs: "70px", md: "80px" }, // reduced size
+                      height: { xs: "70px", md: "80px" }, // reduced size
                       position: "relative",
-                      mb: { xs: "16px", md: "24px" },
+                      mb: "16px", // reduced margin bottom
+                      transition: "transform 0.4s cubic-bezier(0.25, 1, 0.5, 1)",
                     }}
                   >
                     <Image
@@ -151,15 +199,21 @@ const AwardsBenefitsSection = () => {
                   </Box>
 
                   <Typography
+                    className="award-title"
                     sx={{
-                      fontFamily: poppins.style.fontFamily,
-                      fontWeight: 600,
-                      fontSize: { xs: "22px", md: "26px", lg: "30px" },
+                      fontFamily: polySans.style.fontFamily,
+                      fontWeight: 700,
+                      fontSize: { xs: "18px", md: "20px" },
+                      lineHeight: 1.2,
+                      letterSpacing: "0%",
+                      textTransform: "uppercase",
                       color: "#0A0A0A",
-                      mb: "18px",
+                      textAlign: "center",
+                      mb: "12px", // margin bottom to space from details below
+                      transition: "color 0.3s ease",
                     }}
                   >
-                    {award.index}
+                    {award.labelMain}
                   </Typography>
 
                   {award.labelTop && (
@@ -167,40 +221,25 @@ const AwardsBenefitsSection = () => {
                       sx={{
                         fontFamily: polySans.style.fontFamily,
                         fontWeight: 400,
-                        fontSize: { xs: "16px", md: "18px", lg: "20px" },
-                        lineHeight: 1.2,
+                        fontSize: "15px",
+                        lineHeight: 1.25, // tighter line-height
                         letterSpacing: "0%",
                         color: "#5C5C5C",
                         textAlign: "center",
-                        mb: "6px",
+                        mb: award.labelBottom ? "2px" : 0, // reduced spacing between labels
                       }}
                     >
                       {award.labelTop}
                     </Typography>
                   )}
-                                    <Typography
-                    sx={{
-                      fontFamily: polySans.style.fontFamily,
-                      fontWeight: 400,
-                      fontSize: { xs: "20px", md: "22px", lg: "25px" },
-                      lineHeight: 1.2,
-                      letterSpacing: "0%",
-                      textTransform: "uppercase",
-                      color: "#0A0A0A",
-                      textAlign: "center",
-                      mb: "10px",
-                    }}
-                  >
-                    {award.labelMain}
-                  </Typography>
 
                   {award.labelBottom && (
                     <Typography
                       sx={{
                         fontFamily: polySans.style.fontFamily,
                         fontWeight: 400,
-                        fontSize: { xs: "16px", md: "18px", lg: "20px" },
-                        lineHeight: 1.3,
+                        fontSize: "15px",
+                        lineHeight: 1.25, // tighter line-height
                         letterSpacing: "0%",
                         color: "#5C5C5C",
                         textAlign: "center",

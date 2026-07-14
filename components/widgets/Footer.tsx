@@ -9,12 +9,16 @@ import { poppins, ibmPlexSans } from "@/utils/fonts";
 import { ASSETS } from "@/utils/assets";
 import { WEBSITE_DATA } from "@/utils/website";
 import { FooterVariant } from "@/utils/types";
+import { NAV_ITEMS } from "@/public/data/navigation";
 
 const Footer = ({ variant = "usa" }: { variant?: FooterVariant }) => {
   const footerData = WEBSITE_DATA.common.footer;
 
   const orgName = variant === "uae" ? footerData.orgNameUAE : footerData.orgNameUSA;
   const hqLabel = variant === "uae" ? footerData.hqLabelUAE : footerData.hqLabelUSA;
+
+  const leftLinks = NAV_ITEMS.slice(0, 4);
+  const rightLinks = NAV_ITEMS.slice(4);
 
   const linkStyle = {
     color: COLORS.FOOTER_TEXT,
@@ -32,15 +36,15 @@ const Footer = ({ variant = "usa" }: { variant?: FooterVariant }) => {
     >
       {/* Main Footer Content */}
       <Container maxWidth={false} sx={{ maxWidth: CONSTANTS.MAX_WIDTH, pt: { xs: 7, md: 9 }, pb: { xs: 5, md: 7 } }}>
-        <Grid container spacing={{ xs: 5, md: 4 }}>
+        <Grid container columnSpacing={{ xs: 5, md: 6, lg: 8 }} rowSpacing={5}>
 
-          <Grid size={{ xs: 12, md: 3.5 }}>
+          <Grid size={{ xs: 12, md: 3 }}>
             <Stack spacing={3}>
-              <Box sx={{ width: 220, maxWidth: "100%" }}>
+              <Box sx={{ width: 140, maxWidth: "100%" }}>
                 <Image
-                  src={ASSETS.IMAGES.FOOTER_LOGO}
+                  src={ASSETS.IMAGES.LOGO}
                   alt={orgName}
-                  width={220}
+                  width={150}
                   height={90}
                   style={{ width: "100%", height: "auto", objectFit: "contain" }}
                 />
@@ -53,7 +57,7 @@ const Footer = ({ variant = "usa" }: { variant?: FooterVariant }) => {
                   fontSize: "14px",
                   color: COLORS.FOOTER_TEXT,
                   lineHeight: "24px",
-                  maxWidth: 300,
+                  maxWidth: { xs: "100%", md: "240px" }, // constrained to avoid overlap
                   textAlign: "justify",
                 }}
               >
@@ -88,30 +92,6 @@ const Footer = ({ variant = "usa" }: { variant?: FooterVariant }) => {
             </Stack>
           </Grid>
 
-          {/* Col 2 - Quick Links */}
-          <Grid size={{ xs: 12, sm: 4, md: 2.5 }}>
-            <Stack spacing={3}>
-              <Typography
-                sx={{
-                  fontFamily: poppins.style.fontFamily,
-                  fontWeight: 700,
-                  fontSize: "18px",
-                  color: COLORS.WHITE,
-                  letterSpacing: "0.2px",
-                }}
-              >
-                {footerData.quickLinksLabel}
-              </Typography>
-              <Stack spacing={1.2}>
-                {footerData.quickLinks.map((l, index) => (
-                  <Link key={index} href={l.href} style={linkStyle}>
-                    {l.label}
-                  </Link>
-                ))}
-              </Stack>
-            </Stack>
-          </Grid>
-
           {/* Col 3 - Competition Links */}
           <Grid size={{ xs: 12, sm: 4, md: 3 }}>
             <Stack spacing={3}>
@@ -127,7 +107,31 @@ const Footer = ({ variant = "usa" }: { variant?: FooterVariant }) => {
                 {footerData.competitionLinksLabel}
               </Typography>
               <Stack spacing={1.2}>
-                {footerData.competitionLinks.map((l, index) => (
+                {rightLinks.map((l, index) => (
+                  <Link key={index} href={l.href} style={linkStyle}>
+                    {l.label}
+                  </Link>
+                ))}
+              </Stack>
+            </Stack>
+          </Grid>
+
+          {/* Col 2 - Quick Links */}
+          <Grid size={{ xs: 12, sm: 4, md: 3 }}>
+            <Stack spacing={3}>
+              <Typography
+                sx={{
+                  fontFamily: poppins.style.fontFamily,
+                  fontWeight: 700,
+                  fontSize: "18px",
+                  color: COLORS.WHITE,
+                  letterSpacing: "0.2px",
+                }}
+              >
+                {footerData.quickLinksLabel}
+              </Typography>
+              <Stack spacing={1.2}>
+                {leftLinks.map((l, index) => (
                   <Link key={index} href={l.href} style={linkStyle}>
                     {l.label}
                   </Link>

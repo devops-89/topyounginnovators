@@ -13,10 +13,7 @@ const IdeaWhatSection = () => {
     <Box
       sx={{
         backgroundColor: Colors.WHITE,
-        py: {
-          xs: 8,
-          lg: "100px",
-        },
+        py: { xs: "40px", md: "60px" },
       }}
     >
       <Container
@@ -144,17 +141,9 @@ const IdeaWhatSection = () => {
 
                   fontFamily: poppins.style.fontFamily,
                   fontWeight: 400,
-                  fontSize: {
-                    xs: "16px",
-                    md: "18px",
-                    lg: "22px",
-                  },
-                  lineHeight: {
-                    xs: "30px",
-                    md: "32px",
-                    lg: "35px",
-                  },
-                  letterSpacing: "-0.02em",
+                  fontSize: "15px",
+                  lineHeight: "26px",
+                  letterSpacing: "-0.01em",
 
                   color: "#666666",
 

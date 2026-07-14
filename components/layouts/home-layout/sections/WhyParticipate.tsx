@@ -55,7 +55,6 @@ const FeatureItem = ({
   <Box
     sx={{
       textAlign: { xs: "center", md: align },
-      mb: { xs: 4, md: 0 },
     }}
   >
     <Box
@@ -105,9 +104,9 @@ const FeatureItem = ({
     <Typography
       sx={{
         fontFamily: ibmPlexSans.style.fontFamily,
-        fontSize: { xs: "16px", md: "20px" },
+        fontSize: "15px",
         color: Colors.TEXT_MUTED,
-        lineHeight: { xs: 1.6, md: 1.5 },
+        lineHeight: "24px",
       }}
     >
       {item.desc}
@@ -119,8 +118,7 @@ const WhyParticipateSection = () => {
   return (
     <Box
       sx={{
-        pt: { xs: 6, md: 10 },
-        pb: { xs: 8, md: 18 },
+        py: { xs: "40px", md: "60px" },
         backgroundColor: Colors.WHITE,
       }}
     >
@@ -173,10 +171,10 @@ const WhyParticipateSection = () => {
               <Typography
                 sx={{
                   fontFamily: ibmPlexSans.style.fontFamily,
-                  fontSize: { xs: "16px", md: "20px" },
+                  fontSize: "15px",
                   fontWeight: 400,
                   color: Colors.TEXT_MUTED,
-                  lineHeight: 1.6,
+                  lineHeight: "26px",
                   textAlign: { xs: "center", md: "right" },
                   mb: 1.5,
                 }}
@@ -191,7 +189,7 @@ const WhyParticipateSection = () => {
           container
           spacing={{ xs: 4, md: 4 }}
           alignItems="stretch"
-          sx={{ mt: { xs: 5, md: 16 } }}
+          sx={{ mt: { xs: 4, md: 6 } }}
         >
           {/* Left Features */}
           <Grid size={{ xs: 12, md: 4 }} order={{ xs: 2, md: 1 }}>
@@ -200,29 +198,14 @@ const WhyParticipateSection = () => {
                 sx={{
                   display: "flex",
                   flexDirection: "column",
-                  justifyContent: "space-between",
+                  justifyContent: "center",
                   height: "100%",
-                  py: { md: 2 },
+                  gap: { xs: "36px", md: "60px" }, // generous spacing
                 }}
               >
-              {featuresLeft.map((item, index) => (
-                <Box
-                  key={index}
-                  sx={{
-                    flex: 1,
-                    display: "flex",
-                    flexDirection: "column",
-                    justifyContent:
-                      index === 0
-                        ? "flex-start"
-                        : index === 1
-                        ? "center"
-                        : "flex-end",
-                  }}
-                >
-                  <FeatureItem align="right" item={item} />
-                </Box>
-              ))}
+                {featuresLeft.map((item, index) => (
+                  <FeatureItem key={index} align="right" item={item} />
+                ))}
               </Box>
             </ScrollReveal>
           </Grid>
@@ -256,29 +239,14 @@ const WhyParticipateSection = () => {
                 sx={{
                   display: "flex",
                   flexDirection: "column",
-                  justifyContent: "space-between",
+                  justifyContent: "center",
                   height: "100%",
-                  py: { md: 2 },
+                  gap: { xs: "36px", md: "60px" }, // generous spacing
                 }}
               >
-              {featuresRight.map((item, index) => (
-                <Box
-                  key={index}
-                  sx={{
-                    flex: 1,
-                    display: "flex",
-                    flexDirection: "column",
-                    justifyContent:
-                      index === 0
-                        ? "flex-start"
-                        : index === 1
-                        ? "center"
-                        : "flex-end",
-                  }}
-                >
-                  <FeatureItem align="left" item={item} />
-                </Box>
-              ))}
+                {featuresRight.map((item, index) => (
+                  <FeatureItem key={index} align="left" item={item} />
+                ))}
               </Box>
             </ScrollReveal>
           </Grid>

@@ -28,7 +28,7 @@ const ParticipationJourneySection = () => {
   return (
     <Box
       sx={{
-        py: { xs: 8, md: 14 },
+        py: { xs: "40px", md: "60px" },
         backgroundColor: "#FAFAFB",
         position: "relative",
         overflow: "hidden",
@@ -115,7 +115,7 @@ const ParticipationJourneySection = () => {
               sx={{
                 fontFamily: poppins.style.fontFamily,
                 fontWeight: 400,
-                fontSize: { xs: "15px", md: "16px" },
+                fontSize: "15px",
                 color: Colors.TEXT_MUTED,
                 lineHeight: 1.8,
                 maxWidth: 840,
@@ -328,8 +328,8 @@ const ParticipationJourneySection = () => {
                     sx={{
                       fontFamily: poppins.style.fontFamily,
                       fontWeight: 400,
-                      fontSize: "13.5px",
-                      lineHeight: "22px",
+                      fontSize: "15px",
+                      lineHeight: "24px",
                       color: "#555F6D",
                       flexGrow: 1,
                     }}

@@ -18,7 +18,7 @@ const AboutCompetitionsSection = () => {
     <Box
       sx={{
         backgroundColor: Colors.WHITE,
-        py: { xs: 4, md: 12 },
+        py: { xs: "40px", md: "60px" },
       }}
     >
       <Container
@@ -62,9 +62,9 @@ const AboutCompetitionsSection = () => {
               <Typography
                 sx={{
                   fontFamily: ibmPlexSans.style.fontFamily,
-                  fontSize: { xs: 16, md: 18 },
+                  fontSize: "15px",
                   color: Colors.TEXT_MUTED,
-                  lineHeight: { xs: "28px", md: "32px" },
+                  lineHeight: "26px",
                   mb: { xs: 3, md: 4 },
                   textAlign: { xs: "center", md: "left" },
                 }}
