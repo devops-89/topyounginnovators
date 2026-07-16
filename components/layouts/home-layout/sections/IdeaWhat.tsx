@@ -106,6 +106,7 @@ const IdeaWhatSection = () => {
               <Typography
                 component="h2"
                 sx={{
+                  display: "flex",
                   width: "100%",
                   maxWidth: "457px",
 
@@ -131,7 +132,7 @@ const IdeaWhatSection = () => {
                   mb: "18px",
                 }}
               >
-                What are they doing now
+                Building the Skills Behind Every Great Innovation
               </Typography>
 
               <Typography
@@ -150,7 +151,7 @@ const IdeaWhatSection = () => {
                   textAlign: { xs: "center", lg: "right" },
                 }}
               >
-                You Will Develop Skills Like Critical Thinking, Logical Analysis, Reasoning, Different Types Of Brainstorming, Experiment Designing To Test A Hypothesis, And Writing A Problem Statement For Research. You Will Also Learn To Analyze Problems, Generate Ideas, And Evaluate Ideas To Find The Best One.
+                Through guided learning and mentorship, participants strengthen their ability to think critically, analyze problems, explore ideas, test hypotheses, and develop research-backed solutions. Every step helps young minds move from curiosity to confidence — and from ideas to real-world innovation.
               </Typography>
             </Box>
           </ScrollReveal>

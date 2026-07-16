@@ -284,11 +284,13 @@ To help participants bring their ideas to life, we’ve partnered with one of th
         {
           title: "America's Top Young Innovators",
           image: ASSETS.IMAGES.ABOUT_GLOBAL_USA,
+          logo: "/images/logo/USA-TYI-Logo.png",
           href: "https://dev.america.topyounginnovators.org/",
         },
         {
           title: "UAE's Top Young Innovators",
           image: ASSETS.IMAGES.ABOUT_GLOBAL_UAE,
+          logo: "/images/logo/UAE-TYI-Logo.png",
           href: "https://uae.topyounginnovators.com",
         },
         {
@@ -460,7 +462,7 @@ To help participants bring their ideas to life, we’ve partnered with one of th
       "I want to convert my idea into a US patent.",
       "I want to register for the FREE Innovation Camp to prepare for the America's Top Young Innovators Challenge.",
     ],
-    newUpdate: "Enrollment for the FREE Innovation Camp 2025 is now closed. Stay tuned for 2026 registration updates.",
+    newUpdate: "Enrollment for the Free Innovation Camp 2025 is now closed. Stay tuned for updates on the Innovation Camp 2026.",
     form: {
       firstName: "First Name",
       lastName: "Last Name",
@@ -659,7 +661,7 @@ To help participants bring their ideas to life, we’ve partnered with one of th
       sparkle: "Sponsored By DiscoverSTEM Foundation",
       headline: "Free\nInnovation Camp",
       description:
-        "Enrollment For The FREE Innovation Camp 2025 Is Closed. Stay Tuned For Updates On The Innovation Camp 2026.",
+        "Enrollment for the Free Innovation Camp 2025 is now closed. Stay tuned for updates on the Innovation Camp 2026.",
       buttonText: "See Event Recap",
 
       sliderImages: [
@@ -703,7 +705,7 @@ To help participants bring their ideas to life, we’ve partnered with one of th
         label: "ENROLLMENT DEADLINE",
         title: "Sep 30, 2026",
         description:
-          "Enrollment for the FREE Innovation Camp 2025 is closed. Stay tuned for updates on the Innovation Camp 2026.",
+          "Enrollment for the Free Innovation Camp 2025 is now closed. Stay tuned for updates on the Innovation Camp 2026.",
       },
     ],
 
@@ -769,10 +771,10 @@ To help participants bring their ideas to life, we’ve partnered with one of th
     LearningOutcomesData: {
       sparkle: "Develop Skills",
 
-      title: "Learning Outcomes",
+      title: "Building the Skills Behind Every Great Innovation",
 
       description:
-        "You Will Develop Skills Like Critical Thinking, Logical Analysis, Reasoning, Different Types Of Brainstorming, Experiment Designing To Test A Hypothesis, And Writing A Problem Statement For Research. You Will Also Learn To Analyze Problems, Generate Ideas, And Evaluate Ideas To Find The Best One.",
+        "Through guided learning and mentorship, participants strengthen their ability to think critically, analyze problems, explore ideas, test hypotheses, and develop research-backed solutions. Every step helps young minds move from curiosity to confidence — and from ideas to real-world innovation.",
     },
 
   },

@@ -249,8 +249,8 @@ const HomeHeroSection = () => {
                 mb: { xs: "12px", md: "16px" },
               }}
             >
-              Enrollment For The FREE Innovation Camp 2025 Is Closed. Stay Tuned
-              For Updates On The Innovation Camp 2026.
+              Enrollment for the Free Innovation Camp 2025 is now closed. Stay
+              tuned for updates on the Innovation Camp 2026.
             </Typography>
 
             {/* Buttons moved here */}

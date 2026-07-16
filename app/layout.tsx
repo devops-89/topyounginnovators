@@ -18,7 +18,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${poppins.variable} ${ibmPlexSans.variable} ${polySans.variable}`}>
+    <html lang="en" className={`${poppins.variable} ${ibmPlexSans.variable} ${polySans.variable}`} suppressHydrationWarning>
       <body style={{ margin: 0, padding: 0, fontFamily: ibmPlexSans.style.fontFamily }}>
         <AppRouterCacheProvider>
           <Navbar/>

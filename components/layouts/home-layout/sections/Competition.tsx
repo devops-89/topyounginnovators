@@ -135,39 +135,84 @@ const AboutCompetitionsSection = () => {
                       height: { xs: 220, sm: 240, md: 260 },
                       borderRadius: 3,
                       overflow: "hidden",
+                      backgroundColor: item.logo ? "#fff" : "transparent",
                     }}
                   >
                     <Image
                       src={item.image}
                       alt={item.title}
                       fill
-                      style={{ objectFit: "cover" }}
-                    />
-
-                    <Box
-                      sx={{
-                        position: "absolute",
-                        inset: 0,
-                        background:
-                          "linear-gradient(180deg, rgba(0,0,0,0) 40%, rgba(0,0,0,0.4) 100%)",
+                      style={{ 
+                        objectFit: "cover",
+                        opacity: item.logo ? 0.5 : 1,
                       }}
                     />
 
-                    <Typography
-                      sx={{
-                        position: "absolute",
-                        bottom: { xs: 16, md: 20 },
-                        left: { xs: 16, md: 20 },
-                        right: { xs: 16, md: 20 },
-                        fontFamily: poppins.style.fontFamily,
-                        fontWeight: 600,
-                        fontSize: { xs: 15, md: 16 },
-                        color: Colors.WHITE,
-                        lineHeight: 1.4,
-                      }}
-                    >
-                      {item.title}
-                    </Typography>
+                    {item.logo ? (
+                      <Box
+                        sx={{
+                          position: "absolute",
+                          inset: 0,
+                          backgroundColor: "rgba(255, 255, 255, 0.3)",
+                        }}
+                      />
+                    ) : (
+                      <Box
+                        sx={{
+                          position: "absolute",
+                          inset: 0,
+                          background:
+                            "linear-gradient(180deg, rgba(0,0,0,0) 40%, rgba(0,0,0,0.4) 100%)",
+                        }}
+                      />
+                    )}
+
+                    {item.logo ? (
+                      <Box
+                        sx={{
+                          position: "absolute",
+                          top: "50%",
+                          left: "50%",
+                          transform: "translate(-50%, -50%)",
+                          width: "85%",
+                          height: { xs: "85px", md: "95px" },
+                          display: "flex",
+                          alignItems: "center",
+                          justifyContent: "center",
+                        }}
+                      >
+                        <Box
+                          sx={{
+                            position: "relative",
+                            width: "100%",
+                            height: "100%",
+                          }}
+                        >
+                          <Image
+                            src={item.logo}
+                            alt={item.title}
+                            fill
+                            style={{ objectFit: "contain" }}
+                          />
+                        </Box>
+                      </Box>
+                    ) : (
+                      <Typography
+                        sx={{
+                          position: "absolute",
+                          bottom: { xs: 16, md: 20 },
+                          left: { xs: 16, md: 20 },
+                          right: { xs: 16, md: 20 },
+                          fontFamily: poppins.style.fontFamily,
+                          fontWeight: 600,
+                          fontSize: { xs: 15, md: 16 },
+                          color: Colors.WHITE,
+                          lineHeight: 1.4,
+                        }}
+                      >
+                        {item.title}
+                      </Typography>
+                    )}
                   </Box>
                 </Grid>
               ))}

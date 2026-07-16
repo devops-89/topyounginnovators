@@ -161,7 +161,7 @@ export interface IWebsiteData {
       title: string;
       description: string;
       buttonText: string;
-      items: { title: string; image: any; href?: string }[];
+      items: { title: string; image: any; logo?: string; href?: string }[];
     };
     partner: {
       sparkle: string;
