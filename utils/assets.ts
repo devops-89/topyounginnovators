@@ -43,7 +43,7 @@ export const ASSETS = {
     SUBMIT_STEP_1: "/images/submit/step-1.png",
     SUBMIT_STEP_2: "/images/submit/step-2.png",
     SUBMIT_STEP_3: "/images/submit/step-3.png",
-    ABOUT_BOOKS: "/images/competitions/comp.jpeg",
+    ABOUT_BOOKS: "/images/competitions/comp-1.png",
     ABOUT_YOUNG_STUDENTS: "/images/about/young-students.png",
     ABOUT_CLOSE_UP: "/images/about/close-up.png",
     ABOUT_GROUP_LAPTOP: "/images/about/group-laptop.png",

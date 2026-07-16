@@ -76,6 +76,7 @@ const IdeaWhatSection = () => {
                 priority
                 style={{
                   objectFit: "cover",
+                  objectPosition: "30% 40%",
                 }}
               />
             </Box>
