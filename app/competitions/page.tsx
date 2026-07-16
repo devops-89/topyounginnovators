@@ -70,12 +70,20 @@ export default function CompetitionsPage() {
                     borderRadius: 3,
                     overflow: "hidden",
                     backgroundColor: item.logo ? "#fff" : "transparent",
-                    "&:hover img": {
+                    "&:hover .bg-image": {
                       transform: "scale(1.05)",
-                    }
+                    },
+                    "&:hover .logo-container": {
+                      transform: "translate(-50%, -50%) scale(1.08)",
+                      filter: "drop-shadow(0px 8px 16px rgba(0, 0, 0, 0.35))",
+                    },
+                    "&:hover .hover-overlay": {
+                      opacity: 0.4,
+                    },
                   }}
                 >
                   <Image
+                    className="bg-image"
                     src={item.image}
                     alt={item.title}
                     fill
@@ -87,13 +95,25 @@ export default function CompetitionsPage() {
                   />
 
                   {item.logo ? (
-                    <Box
-                      sx={{
-                        position: "absolute",
-                        inset: 0,
-                        backgroundColor: "rgba(255, 255, 255, 0.3)",
-                      }}
-                    />
+                    <>
+                      <Box
+                        sx={{
+                          position: "absolute",
+                          inset: 0,
+                          backgroundColor: "rgba(255, 255, 255, 0.3)",
+                        }}
+                      />
+                      <Box
+                        className="hover-overlay"
+                        sx={{
+                          position: "absolute",
+                          inset: 0,
+                          backgroundColor: "rgba(0, 0, 0, 0.5)",
+                          opacity: 0,
+                          transition: "opacity 0.4s ease",
+                        }}
+                      />
+                    </>
                   ) : (
                     <Box
                       sx={{
@@ -106,6 +126,7 @@ export default function CompetitionsPage() {
 
                   {item.logo ? (
                     <Box
+                      className="logo-container"
                       sx={{
                         position: "absolute",
                         top: "50%",
@@ -116,6 +137,7 @@ export default function CompetitionsPage() {
                         display: "flex",
                         alignItems: "center",
                         justifyContent: "center",
+                        transition: "transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94), filter 0.4s ease",
                       }}
                     >
                       <Box
