@@ -8,7 +8,7 @@ import { Box } from "@mui/material";
 import { CONSTANTS } from "@/utils/enum";
 
 export const metadata: Metadata = {
-  title: "America's Top Young Innovators",
+  title: "Top Young Innovators",
   description: "Next generation of innovators",
 };
 
